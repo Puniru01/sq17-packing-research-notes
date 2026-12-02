@@ -1,0 +1,836 @@
+{
+  "schema": "SQ17-PRO-FINAL-REPLAY-v1",
+  "status": "PASS",
+  "manifest": {
+    "entries_checked": 197,
+    "sha256": "f5b396ffb785616ede935f7d4bef0797be4d966d583d0f6602986b777a97295a"
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "lean_run": false,
+  "complete_original_theorem": false,
+  "target_side": "467553/100000",
+  "proved_frame": "1169/250",
+  "cores": [
+    {
+      "name": "C0",
+      "labels": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "support_deletions": 185,
+      "empty_label": 1,
+      "nodes": 1
+    },
+    {
+      "name": "F1",
+      "labels": [
+        0,
+        1,
+        4,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        22
+      ],
+      "support_deletions": 225,
+      "empty_label": 19,
+      "nodes": 1
+    },
+    {
+      "name": "F2",
+      "labels": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "support_deletions": 153,
+      "empty_label": 16,
+      "nodes": 1
+    },
+    {
+      "name": "F3",
+      "labels": [
+        0,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "support_deletions": 196,
+      "empty_label": 0,
+      "nodes": 1
+    },
+    {
+      "name": "F4",
+      "labels": [
+        1,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "support_deletions": 185,
+      "empty_label": 7,
+      "nodes": 1
+    },
+    {
+      "name": "F5",
+      "labels": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "support_deletions": 251,
+      "empty_label": 18,
+      "nodes": 1
+    }
+  ],
+  "G_statistics": {
+    "nodes": 10,
+    "split_nodes": 1,
+    "empty_leaves": 9,
+    "branch_alternatives": 9,
+    "trace_revisions": 456,
+    "maximum_depth": 1,
+    "unclosed_leaves": 0
+  },
+  "G_negative_controls": [
+    {
+      "case": "missing_branch",
+      "rejected": true,
+      "reason": "missing branch alternative"
+    },
+    {
+      "case": "duplicate_singleton",
+      "rejected": true,
+      "reason": "split fails to cover each live singleton exactly once"
+    },
+    {
+      "case": "missing_empty_domain_inference",
+      "rejected": true,
+      "reason": "wrong post-trace digest"
+    }
+  ],
+  "all_new_image_count": 56,
+  "round3_increment": {
+    "raw": 80,
+    "orbits": 10
+  },
+  "cumulative_vs_fifth": {
+    "raw": 19404,
+    "orbits": 2427
+  },
+  "remaining": {
+    "raw": 240420,
+    "orbits": 30278,
+    "smallest": 131071
+  },
+  "U_control": {
+    "side": "584441261700569/125000000000000",
+    "wall_checks": 68,
+    "pair_checks": 136,
+    "minimum_wall_margin": "224223/2000000000000000000000",
+    "minimum_pair_margin": "224223/1000000000000000000000",
+    "unique_labels_in_square_order": [
+      0,
+      4,
+      6,
+      2,
+      1,
+      12,
+      7,
+      3,
+      14,
+      5,
+      18,
+      20,
+      8,
+      21,
+      9,
+      13,
+      11
+    ],
+    "occupied_mask": 3439615,
+    "passes_all_new_symmetry_images": true
+  },
+  "U_representative": 1900015,
+  "independent_count_replay": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round03/counts/audit_final_counts.py",
+      "--input",
+      "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/input",
+      "--round1",
+      "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round01",
+      "--round2",
+      "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02",
+      "--out",
+      "/workspace/scratch/f1b8cd27d9fc/work/r3_final_run/independent_counts"
+    ],
+    "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+    "exit_code": 0,
+    "elapsed_seconds": 10.993
+  },
+  "conditional_incircle": {
+    "result": "angle-free branch excluded",
+    "ordered_labels": [
+      4,
+      8,
+      1
+    ],
+    "required_total_span": "9987/5000",
+    "available_total_span": "1949/1000",
+    "strict_gap": "121/2500",
+    "whole_occupied_sets_excluded": 0,
+    "checker": "R3 complete-schema exact incircle checker"
+  },
+  "hardened_regressions": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round03/geometry/test_incircle_hardening.py",
+        "--round2",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02"
+      ],
+      "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+      "exit_code": 0,
+      "elapsed_seconds": 0.033
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-O",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round03/geometry/test_incircle_hardening.py",
+        "--round2",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02"
+      ],
+      "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+      "exit_code": 0,
+      "elapsed_seconds": 0.127
+    }
+  ],
+  "conditional_actual_axis_chains": [
+    {
+      "result": {
+        "result": "conditional chain contradiction verified",
+        "axis": 1,
+        "path": [
+          8,
+          12,
+          11
+        ],
+        "endpoint_lower": "5979/2500",
+        "endpoint_upper": "477/200",
+        "strict_gap": "33/5000",
+        "whole_occupied_sets_excluded": 0
+      },
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-B",
+          "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02/chains/verify_chain_cut.py",
+          "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02/chains/min131071_circle.json"
+        ],
+        "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+        "exit_code": 0,
+        "elapsed_seconds": 0.031
+      }
+    },
+    {
+      "result": {
+        "result": "conditional chain contradiction verified",
+        "axis": 0,
+        "path": [
+          0,
+          4,
+          8,
+          1
+        ],
+        "endpoint_lower": "364337/100000",
+        "endpoint_upper": "3631/1000",
+        "strict_gap": "1237/100000",
+        "whole_occupied_sets_excluded": 0
+      },
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "-B",
+          "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02/chains/verify_chain_cut.py",
+          "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02/chains/hard4130815_circle.json"
+        ],
+        "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+        "exit_code": 0,
+        "elapsed_seconds": 0.03
+      }
+    }
+  ],
+  "independent_node": {
+    "status": "PASS",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02/baseline/SQ17_R1_INDEPENDENT.js",
+      "38",
+      "10",
+      "10000"
+    ],
+    "targets": "/workspace/scratch/f1b8cd27d9fc/work/r3_final_run/node_targets.json",
+    "results": [
+      {
+        "name": "C0",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "F1",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "F2",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "F3",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "F4",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "F5",
+        "result": "excluded",
+        "nodes": 1
+      },
+      {
+        "name": "G",
+        "result": "excluded",
+        "nodes": 10
+      }
+    ],
+    "node_version": "v24.22.3",
+    "elapsed_seconds": 31.674,
+    "scope": "independent angular endpoint/derivative method; shared exact polygon grid"
+  },
+  "boundary_controls": {
+    "result": {
+      "result": "PASS",
+      "exact_U_side": "584441261700569/125000000000000",
+      "exact_U_minus_S": "11700569/125000000000000",
+      "U_wall_margin": "224223/2000000000000000000000",
+      "U_pair_margin": "224223/1000000000000000000000",
+      "U_labels": [
+        0,
+        4,
+        6,
+        2,
+        1,
+        12,
+        7,
+        3,
+        14,
+        5,
+        18,
+        20,
+        8,
+        21,
+        9,
+        13,
+        11
+      ],
+      "U_mask": 3439615,
+      "U_canonical_representative": 1900015,
+      "adopted_D4_core_images": 48,
+      "D4_U_controls": 8,
+      "grid_candidate_rectangles": 10196,
+      "nonempty_polygon_intersections_kept": 9890,
+      "degenerate_intersections_kept": 0,
+      "total_retained_grid_boxes": 9890,
+      "angle_stops": [
+        "-83/200",
+        "-83/250",
+        "-249/1000",
+        "-83/500",
+        "-83/1000",
+        "0",
+        "83/1000",
+        "83/500",
+        "249/1000",
+        "83/250",
+        "83/200"
+      ],
+      "exact_angle_cover_check": "89/40000",
+      "positive_and_boundary_controls": [
+        {
+          "name": "U",
+          "squares": 17,
+          "minimum_wall_gap": "224223/2000000000000000000000",
+          "minimum_pair_gap": "224223/1000000000000000000000",
+          "state_choices": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "label_choices": [
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              6
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ],
+            [
+              12
+            ],
+            [
+              7
+            ],
+            [
+              3
+            ],
+            [
+              14
+            ],
+            [
+              5
+            ],
+            [
+              18
+            ],
+            [
+              20
+            ],
+            [
+              8
+            ],
+            [
+              21
+            ],
+            [
+              9
+            ],
+            [
+              13
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_0",
+          "squares": 2,
+          "minimum_wall_gap": "54845/93778",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            1,
+            1
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              12
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_1",
+          "squares": 2,
+          "minimum_wall_gap": "97445/138778",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              12
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_2",
+          "squares": 2,
+          "minimum_wall_gap": "1816005/2124002",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              22
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_3",
+          "squares": 2,
+          "minimum_wall_gap": "535445/513778",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              22
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_4",
+          "squares": 2,
+          "minimum_wall_gap": "140221058/125861125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              22
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_5",
+          "squares": 2,
+          "minimum_wall_gap": "147/125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              22
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_6",
+          "squares": 2,
+          "minimum_wall_gap": "140221058/125861125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              21
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_7",
+          "squares": 2,
+          "minimum_wall_gap": "35158558/32111125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              21
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_8",
+          "squares": 2,
+          "minimum_wall_gap": "148239522/132750125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              21
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_9",
+          "squares": 2,
+          "minimum_wall_gap": "10189808/8673625",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              21
+            ]
+          ]
+        },
+        {
+          "name": "angle_stop_10",
+          "squares": 2,
+          "minimum_wall_gap": "7389933/5861125",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            1,
+            1
+          ],
+          "label_choices": [
+            [
+              16
+            ],
+            [
+              23
+            ]
+          ]
+        },
+        {
+          "name": "wall_and_cell_boundary",
+          "squares": 2,
+          "minimum_wall_gap": "0",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            4,
+            2
+          ],
+          "label_choices": [
+            [
+              0,
+              4
+            ],
+            [
+              8
+            ]
+          ]
+        },
+        {
+          "name": "four_cell_junction",
+          "squares": 2,
+          "minimum_wall_gap": "419/500",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            8,
+            2
+          ],
+          "label_choices": [
+            [
+              18,
+              19,
+              20,
+              21
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "name": "mesh_boundary",
+          "squares": 2,
+          "minimum_wall_gap": "19/500",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            8,
+            4
+          ],
+          "label_choices": [
+            [
+              0
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "name": "independent_angles_touch",
+          "squares": 2,
+          "minimum_wall_gap": "1/2",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              10
+            ],
+            [
+              19
+            ]
+          ]
+        },
+        {
+          "name": "corner_contact",
+          "squares": 2,
+          "minimum_wall_gap": "1/2",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2
+          ],
+          "label_choices": [
+            [
+              0
+            ],
+            [
+              16
+            ]
+          ]
+        },
+        {
+          "name": "touching_chain",
+          "squares": 4,
+          "minimum_wall_gap": "0",
+          "minimum_pair_gap": "0",
+          "state_choices": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "label_choices": [
+            [
+              0
+            ],
+            [
+              4
+            ],
+            [
+              8
+            ],
+            [
+              1
+            ]
+          ]
+        }
+      ],
+      "actual_state_pair_combinations_kept": 479,
+      "independent_scalar_bound_comparisons_per_implementation": 1720,
+      "JS_BigInt_divisions_checked": 14205,
+      "JS_largest_probed_exact_integer": 1658698375000000,
+      "JS_conservative_integer_bound": 2748222901250000,
+      "NumPy_actual_array_dtype": "int64",
+      "NumPy_guard_bound": 16705067404603456,
+      "chord_multiplier": 10000539,
+      "chain_controls_kept": 18,
+      "degenerate_clipping_controls": 3,
+      "lean_compiled": false
+    },
+    "run": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round03/geometry/exact_boundary_control.py",
+        "--round2",
+        "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL/round02"
+      ],
+      "cwd": "/workspace/scratch/f1b8cd27d9fc/deliver/SQ17_PRO_FINAL",
+      "exit_code": 0,
+      "elapsed_seconds": 2.248
+    }
+  },
+  "elapsed_seconds": 111.906
+}

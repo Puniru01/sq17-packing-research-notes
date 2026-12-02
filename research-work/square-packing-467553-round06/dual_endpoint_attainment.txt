@@ -1,0 +1,23 @@
+精确投影模式的端点达到性
+
+令 (t*,b*) 是 Sq17.EndpointRoot.coordinates_spec 在指定闭盒中确定的两多项式公共根，L*=(6+4t*)/(1+2t*−t*²)。在 L* 处取 Sq17.EndpointGeometry.centres 和 directions 提供的显式 17 块。下文和脚本中的方块编号均从 0 起算。
+
+EndpointSupport.lean 中的 axes 依次为 x,y,v,u,q,z。pairGap i j k 定义为沿 k 的有向中心差减去两块沿该轴的支持半宽之和。因此 pairGap=0 正好给出本轮需要的有向分离并有边界接触。EndpointContacts.lean 的 21 个 pair_contact 定理中有如下 19 个模式条件，按轴分组为
+
+    x　0→1
+    y　0→2，2→8，4→6
+    v　1→12，2→10，8→9，9→14，10→11，11→15，12→13，13→16
+    u　3→9，9→11，11→13，13→6
+    q　14→15，15→16
+    z　15→7。
+
+另两条精确接触为 8→10[u] 与 2→1[x]。其余 115 对方块在规范根的完整有理闭盒（各半角参数半宽 10⁻¹²）上，至少有一条带号法向的严格分离裕度大于 0.023737。68 个墙约束中，固定版上游有 15 个精确墙接触定理，其余 53 个的严格裕度都大于 0.583284。这里每块的边长保持为 1。端点的 8、9 号中心距离严格小于 20/17；14 号到顶墙、16 号到右墙的中心距离严格小于 47/74。
+
+dual_endpoint_witness.py 使用 Fraction 实现闭区间运算，仿照固定上游公式逐项检查上述普通不等式。向程序传入 --contacts 和固定上游 EndpointContacts.lean 路径，还会将 21 条及 15 条精确等式的索引和方向与源文件逐条核对。此次两类检查均已执行，退出码 0。等式引用上游逐条的几何及代数证明，严格不等式在本地用有理数独立复核。因而达到性的证据不需要上游的全局最优性分类。
+
+配合 endpoint_exact_mode.py 验证的规范根下界，可以将 L* 称为本轮指定投影模式的精确最小边长。使用普通有理中心、略微放大到 4.675530093604552 的第五轮见证与这里达到 L* 的代数中心是两套不同的坐标。
+
+固定版本上游来源
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/EndpointContacts.lean
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/EndpointSupport.lean
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/EndpointGeometry.lean

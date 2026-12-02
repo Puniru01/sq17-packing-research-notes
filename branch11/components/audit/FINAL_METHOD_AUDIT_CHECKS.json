@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "LP_assignment_equals_full50": true,
+  "LP_cells_equal_finite_source": true,
+  "finite_matrix_rerun": false,
+  "angle_q": "23/200",
+  "independent_corner_count": 256,
+  "independent_minimum_F": "-874207/8000000",
+  "independent_strict_gap": "25553/8000000",
+  "maximum_radial_multiplier": 10000552,
+  "int64_guard": 3740630471404800000,
+  "int64_limit": 9223372036854775808,
+  "source_sha256": {
+    "work/last11_finite/branch_cover.py": "326520e74130234a25b126cb5d43dd1afdade9165e6f3032bc540be13b8d41c7",
+    "work/last11_finite/source/shared_center_filter.py": "d8c6d8a923ff9710fe535d6107b18dc4f5ce6df039d49ff56a94fa8e8bc07e0f",
+    "work/last11_root/shared_center_lp.py": "e82824abe083bd3ce9c3568252288e01fdf5065367410281d5ba0f415ae4cef1",
+    "work/last11_root/SHARED_CENTER_INPUT.json": "a0bcd5979e52c9a718438cfbee9e8576f919f23b9e2dd42f45e715aabf77db60",
+    "work/last11_root/SHARED_CENTER_CERTIFICATE.json": "4969af30ccf92c87e8e7439306feff0f29bed421a9c9d9272aa902dccc72e1ec",
+    "work/last11_analytic/LEFT_ANGLE_PROOF.txt": "4678adad724b1e12541beac7b366c4aa8cd31c12000605d8d7585e33037ecee0",
+    "work/last11_analytic/left_angle_certificate.py": "0ea321ebb60c9b3df5c92210d67729fb67422eb1997481ae519bbd1970a2a5f5"
+  },
+  "whole_11_branch_excluded": false,
+  "whole_occupancy_classes_removed": 0,
+  "lean_run": false
+}

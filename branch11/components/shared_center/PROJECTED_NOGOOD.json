@@ -1,0 +1,282 @@
+{
+  "schema": "SQ17-LAST11-PROJECTED-STATE-NOGOOD-v1",
+  "status": "these nine closed box/angle states cannot occur simultaneously",
+  "scope": "only this nine-state geometric pattern, not the nine full polygon cells and not the complete(1,1) branch",
+  "square_indices": [
+    3,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "state_pattern": [
+    {
+      "square_index": 3,
+      "cell_label": 2,
+      "state_index_in_final50_model": 311,
+      "closed_center_box": [
+        "8451/12500",
+        "7/10",
+        "467/125",
+        "378153/100000"
+      ],
+      "closed_halfangle_interval": [
+        "-291/1000",
+        "-249/1000"
+      ]
+    },
+    {
+      "square_index": 7,
+      "cell_label": 3,
+      "state_index_in_final50_model": 1602,
+      "closed_center_box": [
+        "2043/500",
+        "413537/100000",
+        "909/250",
+        "1843/500"
+      ],
+      "closed_halfangle_interval": [
+        "-83/1000",
+        "-21/500"
+      ]
+    },
+    {
+      "square_index": 9,
+      "cell_label": 5,
+      "state_index_in_final50_model": 735,
+      "closed_center_box": [
+        "149/100",
+        "77/50",
+        "653/200",
+        "663/200"
+      ],
+      "closed_halfangle_interval": [
+        "-291/1000",
+        "-249/1000"
+      ]
+    },
+    {
+      "square_index": 10,
+      "cell_label": 18,
+      "state_index_in_final50_model": 363,
+      "closed_center_box": [
+        "193/100",
+        "99/50",
+        "1149/500",
+        "587/250"
+      ],
+      "closed_halfangle_interval": [
+        "-187/500",
+        "-83/250"
+      ]
+    },
+    {
+      "square_index": 12,
+      "cell_label": 8,
+      "state_index_in_final50_model": 134,
+      "closed_center_box": [
+        "479/200",
+        "489/200",
+        "7/5",
+        "143/100"
+      ],
+      "closed_halfangle_interval": [
+        "-83/200",
+        "-187/500"
+      ]
+    },
+    {
+      "square_index": 13,
+      "cell_label": 21,
+      "state_index_in_final50_model": 175,
+      "closed_center_box": [
+        "386/125",
+        "1569/500",
+        "256/125",
+        "1049/500"
+      ],
+      "closed_halfangle_interval": [
+        "-83/200",
+        "-187/500"
+      ]
+    },
+    {
+      "square_index": 14,
+      "cell_label": 9,
+      "state_index_in_final50_model": 917,
+      "closed_center_box": [
+        "429/200",
+        "439/200",
+        "999/250",
+        "401763/100000"
+      ],
+      "closed_halfangle_interval": [
+        "-249/1000",
+        "-26/125"
+      ]
+    },
+    {
+      "square_index": 15,
+      "cell_label": 13,
+      "state_index_in_final50_model": 1565,
+      "closed_center_box": [
+        "159/50",
+        "323/100",
+        "803/200",
+        "813/200"
+      ],
+      "closed_halfangle_interval": [
+        "-83/500",
+        "-1/8"
+      ]
+    },
+    {
+      "square_index": 16,
+      "cell_label": 11,
+      "state_index_in_final50_model": 2043,
+      "closed_center_box": [
+        "512/125",
+        "413537/100000",
+        "529/200",
+        "268067/100000"
+      ],
+      "closed_halfangle_interval": [
+        "-83/1000",
+        "-21/500"
+      ]
+    }
+  ],
+  "active_row_dependencies": [
+    {
+      "index": 39,
+      "tag": "box_3_1_upper",
+      "square_dependencies": [
+        3
+      ]
+    },
+    {
+      "index": 40,
+      "tag": "wall_3_0_lower",
+      "square_dependencies": [
+        3
+      ]
+    },
+    {
+      "index": 89,
+      "tag": "wall_7_0_upper",
+      "square_dependencies": [
+        7
+      ]
+    },
+    {
+      "index": 148,
+      "tag": "box_12_1_lower",
+      "square_dependencies": [
+        12
+      ]
+    },
+    {
+      "index": 171,
+      "tag": "box_14_0_lower",
+      "square_dependencies": [
+        14
+      ]
+    },
+    {
+      "index": 178,
+      "tag": "wall_14_1_upper",
+      "square_dependencies": [
+        14
+      ]
+    },
+    {
+      "index": 200,
+      "tag": "wall_16_0_upper",
+      "square_dependencies": [
+        16
+      ]
+    },
+    {
+      "index": 344,
+      "tag": "pair_3_9_common_normal_0",
+      "square_dependencies": [
+        3,
+        9
+      ]
+    },
+    {
+      "index": 466,
+      "tag": "pair_7_15_common_normal_0",
+      "square_dependencies": [
+        7,
+        15
+      ]
+    },
+    {
+      "index": 467,
+      "tag": "pair_7_16_common_normal_0",
+      "square_dependencies": [
+        7,
+        16
+      ]
+    },
+    {
+      "index": 488,
+      "tag": "pair_9_10_common_normal_0",
+      "square_dependencies": [
+        9,
+        10
+      ]
+    },
+    {
+      "index": 497,
+      "tag": "pair_9_14_common_normal_1",
+      "square_dependencies": [
+        9,
+        14
+      ]
+    },
+    {
+      "index": 507,
+      "tag": "pair_10_12_common_normal_1",
+      "square_dependencies": [
+        10,
+        12
+      ]
+    },
+    {
+      "index": 524,
+      "tag": "pair_12_13_common_normal_0",
+      "square_dependencies": [
+        12,
+        13
+      ]
+    },
+    {
+      "index": 541,
+      "tag": "pair_13_16_common_normal_0",
+      "square_dependencies": [
+        13,
+        16
+      ]
+    },
+    {
+      "index": 542,
+      "tag": "pair_14_15_common_normal_0",
+      "square_dependencies": [
+        14,
+        15
+      ]
+    }
+  ],
+  "source_linear_system_sha256": "2c602cc01b80092ec38b8e555b4f7bc364e6752de5ba014ab2d4217bf63502d2",
+  "strict_gap": "103820504143201045783588157458219829993925205770753743731721046643975163715268967578125989/16508359866117632316375874739496880171009236748071923813960006485444416648250000000000000000",
+  "other_eight_squares": "arbitrary; not used in any active row or residual term",
+  "cannot_delete_individual_states": true,
+  "whole_branch_excluded": false,
+  "whole_occupancy_classes_removed": 0
+}

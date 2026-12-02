@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "seconds_total": 413.8406564000006,
+  "manifest_entries_at_run": 81,
+  "target_branch_excluded": false,
+  "whole_occupancy_classes_removed": 0,
+  "lean_run": false,
+  "steps": [
+    {
+      "name": "01_scope_U_and_controls",
+      "seconds": 0.264862500000163,
+      "exit_code": 0
+    },
+    {
+      "name": "02_left_angle_256_exact_vertices",
+      "seconds": 0.3358160999996471,
+      "exit_code": 0
+    },
+    {
+      "name": "03_shared_center_exact_combination",
+      "seconds": 0.5907393999996202,
+      "exit_code": 0
+    },
+    {
+      "name": "04_nine_square_state_projection",
+      "seconds": 0.5509285999996791,
+      "exit_code": 0
+    },
+    {
+      "name": "05_complete_finite_cover",
+      "seconds": 412.0591531,
+      "exit_code": 0
+    }
+  ],
+  "line_endings": "Only CRLF in the newly regenerated scope JSON is normalized to LF. All 81 original file hashes and the delivered certificate bytes matched before replay.",
+  "original_result_zip_sha256": "5302f98c2d9a7d0de9ada06e626ebc1a7ba5bad17d571c79e0af30f2965ffd21"
+}

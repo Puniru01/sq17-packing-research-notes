@@ -1,0 +1,437 @@
+{
+  "schema": "SQ17-CRITICAL-RESULT-v1",
+  "date_Asia_Shanghai": "2026-12-02",
+  "classification": "严格子分支引理",
+  "target_side": "467553/100000",
+  "template_side": "1169/250",
+  "actual_mask": 3439615,
+  "canonical_mask": 1900015,
+  "actual_square_labels": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    12,
+    7,
+    3,
+    14,
+    5,
+    18,
+    20,
+    8,
+    21,
+    9,
+    13,
+    11
+  ],
+  "canonical_square_labels": [
+    3,
+    15,
+    13,
+    2,
+    1,
+    7,
+    12,
+    0,
+    5,
+    14,
+    20,
+    18,
+    11,
+    19,
+    10,
+    6,
+    8
+  ],
+  "canonical_template_map": "(L-y,L-x)",
+  "label_assignment": "17 distinct squares are assigned injectively to these 17 closed polygons; general boundary centers need not have unique labels",
+  "local_theorem": {
+    "claim": "No packing at S satisfying N and A9,13",
+    "N": {
+      "reference_centers": [
+        [
+          "1000000000000000224223/2000000000000000000000",
+          "1000000000000000224223/2000000000000000000000"
+        ],
+        [
+          "3000000000000000672669/2000000000000000000000",
+          "1000000000000000224223/2000000000000000000000"
+        ],
+        [
+          "1000000000000000224223/2000000000000000000000",
+          "3000000000000000672669/2000000000000000000000"
+        ],
+        [
+          "1000000000000000224223/2000000000000000000000",
+          "8351060187209103775777/2000000000000000000000"
+        ],
+        [
+          "8351060187209103775777/2000000000000000000000",
+          "1000000000000000224223/2000000000000000000000"
+        ],
+        [
+          "6276900156029786927713/2000000000000000000000",
+          "1000000000000000224223/2000000000000000000000"
+        ],
+        [
+          "8351060187209103775777/2000000000000000000000",
+          "3000000000000000672669/2000000000000000000000"
+        ],
+        [
+          "8351060187209103775777/2000000000000000000000",
+          "8351060187209103775777/2000000000000000000000"
+        ],
+        [
+          "7042021556575177175437/10000000000000000000000",
+          "27042021556575181659897/10000000000000000000000"
+        ],
+        [
+          "574417397599290054149/400000000000000000000",
+          "33880434332633636805387/10000000000000000000000"
+        ],
+        [
+          "15567371631708795228733/10000000000000000000000",
+          "21129358718403523594279/10000000000000000000000"
+        ],
+        [
+          "22885785015115869407021/10000000000000000000000",
+          "27967771494461978739769/10000000000000000000000"
+        ],
+        [
+          "11552413921186110513173/5000000000000000000000",
+          "2816895091730280040017/2000000000000000000000"
+        ],
+        [
+          "15135638922611156452097/5000000000000000000000",
+          "10552624126362925731401/5000000000000000000000"
+        ],
+        [
+          "23473248265102856235011/10000000000000000000000",
+          "8351060187209103775777/2000000000000000000000"
+        ],
+        [
+          "4056342140821208500441/1250000000000000000000",
+          "16862469307469271418779/5000000000000000000000"
+        ],
+        [
+          "8351060187209103775777/2000000000000000000000",
+          "5226920265025129263023/2000000000000000000000"
+        ]
+      ],
+      "rho": "1/100",
+      "constrained_squares": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "definition": "abs(x_i-reference_x_i)<=rho and abs(y_i-reference_y_i)<=rho for every i other than5"
+    },
+    "A9_13": {
+      "squares": [
+        9,
+        13
+      ],
+      "eta": "13/10000000000",
+      "definition": "there exist a unit direction v and one directed unit edge of each listed square; every coordinate differs from v by at most eta"
+    },
+    "square11_nearparallel_assumption": false,
+    "other_fifteen_angles": "free independent rotations",
+    "square5_center": "unrestricted except actual walls and nonintersection",
+    "boundary_tangency_allowed": true,
+    "directed_axes": "deduced from closed-cell screens and actual support geometry, not additional hypotheses",
+    "complete_proof": "PROOF.txt",
+    "angle_cover": {
+      "common_t": [
+        "79/250",
+        "163/400"
+      ],
+      "low_t_closed_through": "9051099/25000000",
+      "high_red_closed_from": "1654733/5000000",
+      "low_red_bridge_t": [
+        "3620439/10000000",
+        "41/100"
+      ],
+      "low_red_bridge_b": [
+        "0",
+        "3309487/10000000"
+      ],
+      "all_cut_boundaries_retained": true
+    },
+    "own11_actual_geometry": {
+      "derived_halfangle": [
+        "79/250",
+        "41/100"
+      ],
+      "tail_intervals_excluded": 46,
+      "actual_axis_boxes": 37788,
+      "axis_owner": "square11 itself; positive actual direction w"
+    },
+    "high_residual_loss": "5993/300000000000",
+    "low_chain_loss": "7631/500000000000",
+    "final_strict_gap": "2377807/30000000000000"
+  },
+  "whole_actual_occupancy_constraints": {
+    "proof": "components/geometry/GEOMETRY_REPORT_zh.txt",
+    "certificate": "components/geometry/geometry_certificate.json",
+    "bottom_chain_square_indices": [
+      0,
+      1,
+      12,
+      5,
+      4
+    ],
+    "top_chain_square_indices": [
+      3,
+      9,
+      14,
+      15,
+      7
+    ],
+    "all_adjacent_actual_separating_normals": "n_x>1/20 when directed left to right",
+    "each_chain_vertical_span_lower_bound": "sqrt(24904792191)/400000",
+    "excluded_closed_strips": [
+      "all bottom y_i<=447/500",
+      "all top y_i>=S-447/500"
+    ],
+    "complement": [
+      {
+        "first_bottom_above_cut_position": 1,
+        "first_top_below_cut_position": 1,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 1,
+        "first_top_below_cut_position": 2,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 1,
+        "first_top_below_cut_position": 3,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 1,
+        "first_top_below_cut_position": 4,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 1,
+        "first_top_below_cut_position": 5,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 2,
+        "first_top_below_cut_position": 1,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 2,
+        "first_top_below_cut_position": 2,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 2,
+        "first_top_below_cut_position": 3,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 2,
+        "first_top_below_cut_position": 4,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 2,
+        "first_top_below_cut_position": 5,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 3,
+        "first_top_below_cut_position": 1,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 3,
+        "first_top_below_cut_position": 2,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 3,
+        "first_top_below_cut_position": 3,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 3,
+        "first_top_below_cut_position": 4,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 3,
+        "first_top_below_cut_position": 5,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 4,
+        "first_top_below_cut_position": 1,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 4,
+        "first_top_below_cut_position": 2,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 4,
+        "first_top_below_cut_position": 3,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 4,
+        "first_top_below_cut_position": 4,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 4,
+        "first_top_below_cut_position": 5,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 5,
+        "first_top_below_cut_position": 1,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 5,
+        "first_top_below_cut_position": 2,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 5,
+        "first_top_below_cut_position": 3,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 5,
+        "first_top_below_cut_position": 4,
+        "status": "open; not excluded"
+      },
+      {
+        "first_bottom_above_cut_position": 5,
+        "first_top_below_cut_position": 5,
+        "status": "open; not excluded"
+      }
+    ],
+    "all_eight_template_masks": "these necessary chain constraints checked directly on four masks, then by the true-S-safe x/y swap on the other four"
+  },
+  "local_partition": [
+    {
+      "name": "N complement",
+      "definition": "some coordinate of some i!=5 has absolute reference deviation>1/100",
+      "status": "open"
+    },
+    {
+      "name": "N intersect A9,13 complement",
+      "definition": "N holds, and every common unit vector / pair of chosen edges violates at least one eta coordinate inequality",
+      "status": "open"
+    },
+    {
+      "name": "N intersect A9,13",
+      "status": "excluded by the new conditional theorem"
+    }
+  ],
+  "symmetry": {
+    "L_minus_S": "47/100000",
+    "actual_formula": "tau_S(p)=tau_L(p)-(L-S)b",
+    "safe_unshifted_mask_pairs": [
+      [
+        1900015,
+        2947007
+      ],
+      [
+        1900255,
+        2947967
+      ],
+      [
+        3439615,
+        3727103
+      ],
+      [
+        3454975,
+        3730943
+      ]
+    ],
+    "local_reference_branch_directly_proved": 3439615,
+    "local_reference_branch_by_xy_swap": 3727103,
+    "six_other_unshifted_images": "require shifted-label identification or separate proofs; all whole-class complements remain open",
+    "strict_interior_label_drift_control": {
+      "true_S_map": "(S-y,S-x)",
+      "source": [
+        "1197059/600000",
+        "7/2"
+      ],
+      "target": [
+        "117553/100000",
+        "1608259/600000"
+      ],
+      "source_unique_label": 5,
+      "frozen_expected_label": 14,
+      "actual_target_unique_label": 10,
+      "unit_square_direction": [
+        "1",
+        "0"
+      ],
+      "real_one_square_at_S": "PASS"
+    }
+  },
+  "surviving_box": {
+    "path": "components/geometry/geometry_certificate.json",
+    "field": "nondegenerate_incircle_surviving_box",
+    "status": "incircle/center-distance relaxation only, not a verified square packing",
+    "first_failed_local_inequality": "abs(x_0-reference_x_0)<=1/100"
+  },
+  "low_only_scalar_control": {
+    "path": "components/scalar/LOW_ONLY_SURVIVOR.json",
+    "status": "survives low-chain scalar relaxation; newly excluded by the upper bridge; not a real packing"
+  },
+  "U_control": {
+    "wall_margin": "224223/2000000000000000000000",
+    "pair_margin": "224223/1000000000000000000000",
+    "wall_margin_if_reused_at_S": "-187209103775777/2000000000000000000000",
+    "all_eight_true_U_images": "PASS"
+  },
+  "U": "584441261700569/125000000000000",
+  "whole_occupancy_classes_removed": 0,
+  "raw_occupancy_sets_removed": 0,
+  "remaining": {
+    "raw": 240420,
+    "orbits": 30278
+  },
+  "remaining_count_source": "unchanged frozen baseline; no ordinary core enumeration performed this round",
+  "complete_original_theorem": false,
+  "lean_run": false,
+  "verification": {
+    "entry": "python -B VERIFY.py",
+    "requires": "Python3.10+ standard library; no network",
+    "methods": [
+      "exact rational geometry",
+      "complete conservative closed angle-cell coverage",
+      "211 positive Bernstein coefficients",
+      "independent own11 support replay",
+      "U positive controls and relaxation countercontrols"
+    ],
+    "optimization_flag": "entry rejects -O/-OO because preserved independent audits use asserts"
+  }
+}

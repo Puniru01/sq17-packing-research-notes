@@ -1,0 +1,4 @@
+'DeskCellBridge.to_geometric_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2.Trial.no_F2_model' depends on axioms: [propext]
+'F2.Geometry.forbidden_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F2.Geometry.forbidden_F2_at_desk' depends on axioms: [propext, Classical.choice, Quot.sound]

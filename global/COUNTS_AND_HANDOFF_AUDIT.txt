@@ -1,0 +1,242 @@
+SQ17 PRO Round 3 — independent combinatorial, provenance and handoff audit
+Task L-square-packing-cut-32a50befccc6c78550099f21
+
+CONCLUSION
+The exact combinatorial audit passes. The adopted six Round1/Round2 cores
+remove19,324 raw17-subsets /2,417 D4 orbits from the original fifth-round
+survivors259,824 /32,705. Their exact remaining set is240,500 /30,288.
+
+The already-discovered15-label candidate
+  C={0,2,4,5,6,8,9,10,11,16,17,18,19,20,21}, mask4132725
+adds exactly80 raw subsets /10 orbits beyond those six, with zero overlap
+inside the fifth-round survivor baseline. Its geometric auditor separately
+confirmed a complete certificate at L=1169/250, fresh-process replay, and
+independent angular JavaScript exclusion. That separate adoption makes the
+final seven-core totals:
+  Cumulative new versus fifth round:19,404 /2,427.
+  Remaining:240,420 /30,278.
+  Overall removed versus all C(24,17) subsets:105,684 /13,315.
+The unrestricted seventeen-square theorem remains unproved in this work.
+
+This standard-library checker itself certifies counting and provenance, not
+geometric impossibility. Its data keys beginning conditional_ intentionally
+keep that separation explicit. They give the final adopted numbers once the
+separate C certificate is accepted. The separate geometric certificate is
+  work/r3_pending_b/PENDING_CORE_CERTIFICATE.json
+  SHA25630e7a009a7e2af84e7c1741e056ddbc021db0e40b17043e1fcf48611c5d497a4.
+Its recorded tree has10 nodes,1 split,9 empty leaves,456 support-deletion
+revisions,depth1,all9 live singleton alternatives,0 unclosed leaves.
+Do not replace full geometric replay with this counting report.
+
+EXACT TABLE
+Stage                                    Raw17-subsets   Template D4 orbits
+All24-label17-subsets                          346104                43593
+Central>=7 rule already excluded               75504                 9529
+Old seven cores extra after central             10776                 1359
+Original fifth-round survivors                 259824                32705
+Round1 added                                     6156                  770
+Round1 survivors                               253668                31935
+Round2 added after Round1                       13168                 1647
+Six-core survivors                             240500                30288
+Round3 adopted C added                             80                   10
+Seven-core cumulative added                     19404                 2427
+Seven-core survivors                           240420                30278
+
+No row obtained by multiplying the orbit count by8. The cumulative new
+set consists of3 size4 orbits and2424 size8 orbits. The final survivor set
+consists of451 size4 orbits and29827 size8 orbits. All10 new C orbits have
+size8. The old seven input cores have52 distinct images in total; every
+one of these52 is nonredundant. Seven times eight is only an upper bound.
+
+D4 GROUP ORDER AND BURNSIDE
+Our order differs from the older product(swap,flip_x,flip_y) order.
+The exact maps use L=1169/250:
+  R(x,y)=(L-y,x), Mx(x,y)=(L-x,y).
+Order:identity,R90,R180,R270,Mx,R90_Mx,R180_Mx,R270_Mx.
+The composite first applies Mx, then the indicated rotation.
+All eight permutations are recovered by equality of rational polygon
+vertex sets; bijection, distinctness, group closure, and all orbit
+partitions are checked.
+
+Fixed counts in this documented order:
+  Fifth-round survivors [259824,0,0,0,460,448,460,448].
+  Six-core cumulative new [19324,0,0,0,6,0,6,0].
+  C incremental [80,0,0,0,0,0,0,0].
+  Seven-core cumulative new [19404,0,0,0,6,0,6,0].
+  Seven-core survivors [240420,0,0,0,454,448,454,448].
+Every fixed-count sum divided by8 equals the corresponding orbit count.
+For each nonidentity element, fixed subsets constructed as unions of
+whole permutation cycles equal the direct-action fixed subsets exactly.
+
+ALL TEN ADDITIONAL REPRESENTATIVES
+  4132735,4132855,4132861,4140919,4140925,4141045,4149175,4149181,
+  4153269,4165621.
+
+Eight core images:
+  4132725,4149045,8196051,8200131,12504876,12513036,16531338,16563978.
+Their union has256 raw17-supersets before existing filters and80 afterward.
+The candidate has6 central labels, contains no old core image, and is not
+made redundant by the adopted six. Each of the80 credited supersets was
+an actual member of the full original baseline and the full R2 survivor
+set; the exact set difference, not just the count, is archived.
+
+MINIMUM AND DIAGNOSTIC STATES
+Minimum remaining canonical representative is131071:
+  {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16}.
+The separately explored4130815 also remains:
+  {0,1,2,3,4,5,6,7,8,9,10,16,17,18,19,20,21}.
+Both full R2 relaxation-state files remain continuation evidence, not true
+geometric packing certificates. Conditional chain contradictions exclude
+only their stated center boxes or angle states; they do not delete an
+entire17-label representative. Their credited whole-pattern gain is zero.
+Some earlier R1 exploration statuses for4132735 and other now-excluded
+representatives were relaxation feasible at coarser parameters. The new
+complete geometric certificate supersedes those statuses; there is no
+conflict between coarse relaxation feasibility and a finer exclusion.
+
+The exact positive packing U=4.675530093604552 uses raw mask3439615 and
+canonical template representative1900015. Both remain after all seven
+cores. This independent audit recomputed17 exact unit-direction equations,
+68 strictly positive wall margins,136 positive actual-axis separation
+margins, unique cell membership of those particular centers, and all old
+and new core-image mask tests. Minimum margins:
+  wall224223/2000000000000000000000;
+  pair224223/1000000000000000000000.
+The U control is strictly ABOVE S=4.67553 and is not a counterexample at S.
+U-S=11700569/125000000000000=0.000000093604552.
+
+STRUCTURAL LIMIT OF TEMPLATE-ONLY EXCLUSIONS
+Because S<U<L and the U configuration is a valid packing in [0,L]^2,
+a strategy consisting only of unconditional exclusions proved in that
+larger L template can never remove every17-label set: the U orbit must
+remain. Closing the target theorem therefore requires S-specific
+information for some survivors, or another argument that preserves the
+exact target side. Such a rule cannot automatically be reflected by the
+larger template: prove an appropriate transfer or check each image.
+This is separate from the weakness of any chosen mesh or chain relaxation.
+
+SOURCE AND HASH BINDING
+All78 input-manifest entries,25 R1-manifest entries and35 R2-manifest
+entries passed their supplied SHA256 checks. The original input ZIP hash
+matches the R1 receipt. The three R2 baseline copies are byte-identical to
+R1. R2's stored baseline SHA256 equals the actual R1 certificate hash.
+
+The24 ordered rational vertex lists in data/cells.json equal the literal
+Fin24 table in Frozen24Cells.lean exactly, including vertex order. This
+source binding was independently parsed without importing source helpers,
+executing Lean, or contacting the internet.
+
+Input ZIP:b98cf05a469533ebfc7887f65ad2c262da68bf45c363444e4e80c29d941366b0
+Cells JSON:bab7c95291806b62a7d7b00d7cbcc1533f29d7710d9ad3e73136f176e353f77d
+Original surviving_orbits.txt:08a6263943dca72b08e043d28ca5dae0491e0b7b7be8c10ec08289df012da47b
+Frozen24Cells.lean:c92f9bcfb2844f851f67490b3c53e22c653cb42ba14658d5b94b74eb44eab75a
+R1 certificate:d4e0e306837d39afb1349150504dc1a7a196213d465d6d6e77af01eb28c80790
+R2 certificate:0decc36468fa408b3b2d3f0950dac87c8bdac80165351a54be69d512f9be9da8
+This counter:564993f26e5f6a60a167bacfb85d777f2ae7349b13a0d511db7804cd901b68f3
+
+Source attribution must preserve Oscar Fitzharding,sq17-lean v1.0.0,
+commit0a7167efa8dcae7fa73855890630fb7e2de550ed and the embedded MIT
+copyright/license in Frozen24Cells.lean. The endpoint uses the supplied
+rational adaptation of the Bidwell layout formulas; it is not a new packing
+found by this work. The pairwise geometry engines adapt supplied round05
+polygon_wall_filter.py,replay_square_filter.py,rotation_cell_filter.js.
+Our contributions here are extra certified cores, proof replay and counting
+work. Do not attribute the original24-cell reduction or endpoint to them.
+
+EXACT SET CROSS-CHECKS
+1. Directly scan all346104 complements of seven blank labels.
+2. Expand every published fifth-round,R1 andR2 canonical representative;
+   compare entire removed and remaining raw sets to the direct scan.
+3. Independently generate all17-supersets of each core image and intersect
+   the relevant baseline; compare exact removal sets for every round.
+4. Reconstruct the full orbit partition without using published reps.
+5. Independently enumerate nonidentity fixed sets by permutation cycles;
+   compare exact sets with direct group action, then check Burnside.
+The script imports only standard-library modules and no prior counting or
+geometry code. Every archived raw set is complete.
+
+FULL SETS AND PORTABLE HASHES
+results/ contains gzip-compressed raw-set lists and plain representative
+lists for all13 stages. Lists are sorted decimal masks, one per line,
+with a final LF. INDEPENDENT_FINAL_COUNTS.json records each count,size,
+canonical uncompressed SHA256 and encoded-file SHA256. Across Python or
+zlib versions, compare canonical uncompressed hashes; compression bytes
+are not a mathematical invariant.
+
+Final30278 representatives:
+  conditional_seven_survivors_reps.txt
+  SHA2567f12b831ede09fbed9f6f40c4a688218b86edd714d632e3035723b53b9ae2ac7.
+Final240420 raw set, canonical uncompressed SHA256:
+  a470ff60bf81217cced2180e941cdd549aac7da94e8dbed499110803cb5fcb34.
+Additional10 representatives:
+  conditional_pending_new_after_six_reps.txt
+  SHA25684cf3497298f223baf839fe241e019dcd910db8cc517d3a48c982f70784dd9ef.
+
+ACTUALLY EXECUTED COUNT REPLAY
+From the supplied workspace root:
+  python -B work/r3_count_c/audit_final_counts.py --input SQ17_PRO_INPUT --round1 deliver/SQ17_PRO_ROUND01 --round2 deliver/SQ17_PRO_ROUND02 --archive upload/SQ17_PRO_INPUT.zip --out work/r3_count_c/results
+Exit0,PASS. Complete actual output:COUNT_AUDIT_RUN.log.
+The final run includes exact Lean-literal/JSON binding. No Lean compilation
+was executed by this auditor. Original Lean receipts are historical source
+receipts, not evidence that this round ran Lean.
+
+FIRST LOCAL COMMAND AND PATH GOTCHAS
+The final top-level verifier should be the FIRST local command: it must
+replay the six adopted proofs,the pending complete tree,exact counting and
+positive/equality controls. The final packager chooses its filename.
+Until that wrapper exists,the existing six-core geometric entry is:
+  python -B round02/SQ17_R2_VERIFY.py --node
+Run from the final archive root; it replays R1 and all five R2 proofs.
+Then run the pending finite_branch_certificate.py with explicit paths:
+  --state round01/SQ17_R1_CERTIFICATE.json
+  --engine round01/SQ17_R1_VERIFY.py
+  --node
+and its corresponding saved certificate. Never use --generate as the
+ordinary verification entry; it is certificate construction.
+
+The packaged independent count command can be:
+  python -B round03/counts/audit_final_counts.py --input input --round1 round01 --round2 round02 --out <fresh-output-directory>
+No NumPy,Node,Lean or internet is needed for that command. The geometry
+entry needs Python3.10+,NumPy,and Node for --node. Optional --archive
+checks the original ZIP only when that archive is present; input/ itself
+is fully verified from its supplied SHA256 manifest either way.
+
+Keep the input/research-work sibling directories intact. Source round05
+programs locate rounds02-04 relatively and parse Frozen24Cells.lean.
+Do not point Lean users at the standalone FrozenCellReduction.lean as a
+self-contained file: it imports upstream Sq17Lean modules absent as separate
+source files. The consolidated Frozen24Cells.lean is the intended bundled
+reduction source and preserves those sections and license internally.
+The included goldbach-work/lean directory only supplies pinned toolchain
+and manifest metadata; Mathlib binary dependencies are not bundled.
+check_lean.py expects elan and prepared .lake package build outputs,so it
+is not the first offline command. Historical platform/Lean statuses must
+not be reported as current compilation success.
+
+QUANTIFIER CHECKLIST FOR HANDOFF PROSE
+The target is exactly ProjectionChains.lean:frozen_statement_iff,which is
+an equivalence defining the unrestricted target,not a proof of exclusion.
+Use closed [0,S]^2,arbitrary real centers,independent unit directions,and
+pairwise disjoint OPEN interiors. Boundary contact is allowed.
+The reduction produces an injective assignment from the17 square indices
+to17 distinct closed-cell labels. A center on a partition boundary may
+belong to multiple cells; do not impose unique ownership or count those
+labels as multiple physical squares. Region labels0..23 are unrelated to
+the reference configuration's square numbers9,11,13.
+The counted D4 orbits are template label-set orbits,not a classification
+of all geometric configurations or necessarily target-container symmetry
+classes. One label set still allows continuum-many poses.
+All seven new cores are valid in L=4.676,so their D4 transport to target S
+is legitimate. The known U packing does not threaten those local cores,
+but it precludes claiming a global17-square exclusion at L.
+The two numerical geometry checkers share exact polygon grids; their
+angular bounds,state encodings and propagation differ. Call them independent
+angular/finite checkers,not completely independent geometry foundations.
+No supplied finite exclusion certificate is claimed Lean-kernel checked.
+
+ERRATUM IN FROZEN PROSE
+Round2 evidence/R2_AUDIT_REPORT.txt contains the line claiming five core
+sizes10,11,12,12,13. Correct sizes computed from certificate labels are
+10,11,11,11,13. The Round2 brief,F3/F4 label sets,numeric certificates and
+all counts are correct. Preserve the historical file and place an erratum
+in the final report instead of silently rewriting the frozen delivery.

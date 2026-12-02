@@ -1,0 +1,135 @@
+第六轮　右上角两个必要残差的 Lean 证书与上游局部证明清单
+
+一　计算接口
+
+模块 UpperCornerAngles 中令 c=(1−t²)/(1+t²)，s=2t/(1+t²)，
+d=(1−b²)/(1+b²)，e=2b/(1+b²)，并令
+
+    X=1/2+(2+cs+3s−sL)/c，Y=3/2+(2+3c−cL)/s。
+    A=d(L−3/2−X)+e(L−3/2−Y)−1。
+    B=(cd−se)(d(L−1)−e(Y+1/2)−1)
+       +(ce+sd)((d+e)(L−1)−1)−(2+c+2s)。
+
+L 的三个数值给出三组实际核验的结论。均适用 t≤0.415。设 t₀、b₀、
+g 如下，则对每个 t≥t₀，b₀≤b≤1 时严格有 A<−g，0≤b≤b₀ 时严格有 B<−g。
+
+L                         t₀                       b₀                       g
+4.67553                   0.3620439                0.3309487                10⁻⁷
+4.67553009360             0.36204389331432338       0.33094867472273991       10⁻¹²
+4.675530093604550951633   0.36204389331432338345    0.33094867472273991043    10⁻²²
+
+函数名为 residualAAt L t b、residualBAt L t b；冻结边长还可以使用
+residualA t b、residualB t b。对应的高、低 b 定理分别为 highA/lowB、
+sharp_highA/sharp_lowB 与 ultra_highA/ultra_lowB。最后两组另有
+sharp_small、ultra_small，覆盖 0≤t≤t₀，结论为
+
+    (s+c)L < 3+c+2(s+c) 。
+
+这恰好与上轮六块斜向投影链的不等式相反。以最后一组为例，三段加在
+一起可用于排除满足相应几何必要条件的整个闭角度区间。具体哪些真实
+装填强制这些投影不等式，须使用本轮另附的几何归约。
+
+二　内核核验
+
+每个角度矩形提供一组整数系数以及一条对任意实数 t、b 成立的多项式
+恒等式。先用正分母清掉 A、B 的有理式，再给 −A−g 或 −B−g 的分子
+额外扣去一个严格正的小常数。对 A、B，所得多项式的双次数分别不
+超过 (6,2)、(4,4)。用两个坐标距矩形四条边的非负量表示，乘正数后
+所有系数为自然数。对可取到的矩形边界，任何基因子等于零均合法，
+之前扣去的正数仍保证严格负。每组边长有 21+25 个系数，总计 138 个。
+
+endpoint_angle_tables.py 从有理有界插值生成 UpperCornerAngleData.lean。
+Lean 直接以 ring 核验全部六条实多项式恒等式，独立核验正分母、系数
+非负、矩形覆盖和低角度多项式的符号。因此证书生成器对有限样点的
+算术无须加入形式证明的假设。复核时先编译 UpperCornerAngleData.lean，
+然后在相同 LEAN_PATH 编译 UpperCornerAngles.lean；本地项目锁定 Lean
+4.36.0。两模块单线程均退出 0，无警告。one_residual_negative、
+sharp_highA、sharp_lowB、sharp_small、ultra_highA、ultra_lowB、ultra_small
+的公理检查均仅列 propext、Classical.choice、Quot.sound。
+
+UpperCornerAngles.lean SHA-256
+c4d0083af095716393d14c7dddcd542ca3128d9680e520efd496b22bebf7664b
+UpperCornerAngleData.lean SHA-256
+5b07cff212e3bc00d4f61352c7f27ef963e5bd19ffe1b29634c22cbda8dd6afa
+
+三　固定上游中另一条局部刚性路线
+
+Fitzharding 的 CaptureChart.side_eq_of_local_capture 假定一个真实装填
+在指定局部坐标图内，45 个受约束运动坐标均以 10⁻⁷ 控制，另有三个
+滑移参数处于指定范围，再由 L≤临界边长推出等号。它的假设包括坐标
+图归属。上游全局最优性还要验证所有候选的归约。
+
+固定版本 manifest.json 的直接和间接项目依赖中，
+CaptureLocalOptimality 有 186 个源模块，共 2,710,898 字节；182 个
+单独发布在仓库中，另外四个共 2,043,287 字节。四个模块及大小是
+EndpointStrictGaps 410,011，LocalRigidityMatrixData 458,694，
+LocalRigidityWeightData 306,285，LocalSliderUnwanted 868,297。它们
+位于 718,897,665 字节的 generated-sources.tar.gz。本轮读取公开索引，
+没有下载该大型源档，也没有将其作为本轮两个残差定理的依赖。
+
+上游 93 个 LocalResidual/Chunk000 至 Chunk092 的 SHA-256 全部与使用
+decide +kernel 的小型 Lean 模板匹配；不能将完整最优性定理使用的
+native_decide 一概归到这 93 处。本轮并未编译整条上游局部刚性链。
+上面给出的残差定理则由本轮编译独立核验。
+
+固定提交和原始文件
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/CaptureLocalOptimality.lean
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/LocalRigidityCertified.lean
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/Sq17Lean/LocalResidual/Chunk000.lean
+https://github.com/ofitzharding/sq17-lean/blob/0a7167efa8dcae7fa73855890630fb7e2de550ed/manifest.json
+
+四　不截断临界常数的证明
+
+记 T、b₀ 为固定版本 Sq17.EndpointRoot.coordinates 的两个分量，令
+K=(6+4T)/(1+2T−T²)。这两个参数是作者指定小盒中一对具体多项式
+p₀、p₁ 的唯一公共零点。定位给出 0.362≤T≤0.415，
+0.3309≤b₀≤0.331，以及 4.67553≤K≤4.67554。
+
+令 A=N_A/D_A、B=N_B/D_B，其中 H=1+t²，V=1+b²，
+D_A=V(1−t²)H(2t)，D_B=HV²(2t)。在 t≥0.362 时两分母严格为正。
+将 L 代为 (6+4t)/(1+2t−t²)，逐系数展开可得
+
+    A = p₀/[t(t+1)HV]，
+    B−(cd−se)A = 2p₁/[V²(t+1)H²]。
+
+因此在 L=K、t=T、b=b₀ 时，两个分子都恰为零。在 t∈[0.362,0.415]，
+N_A 对 t、b 在 b∈[0.3309,1] 上分别严格递减；N_B 在 b∈[0,0.331]
+上对 t 严格递减、对 b 严格递增。可对两变量的偏导数作有理 Bernstein
+核验。偏导数关于 L 为仿射，只须在上述 K 的上下两个有理边长分别
+验证。对每个分子，L 的系数也处处严格为正，两个下界分别超过 2 和 1。
+endpoint_exact_mode.py 对这些符号和两条代数恒等式作了独立验证。
+
+若 L<K 且 t≤T，六块链所需的边长已超过 L，可直接由一元二次式
+6+4t−L(1+2t−t²) 的符号看出。若 t≥T，在 b≥b₀ 的部分有
+N_A(L,t,b)<N_A(K,T,b₀)=0；在 b≤b₀ 的部分有
+N_B(L,t,b)<N_B(K,T,b₀)=0。所以对应的接触投影条件下必须 L≥K。
+这个论证排除了任意小正量的欠缺，依赖那些投影条件能从实际摆法推出。
+
+五　精确端点的形式化结果
+
+UpperCornerExact.lean 直接导出 high、low、small。它们采用由 Banach 不动点
+定理选出的实际公共零点定义 rootT 与 rootB，定义 endpoint=K。三个定理
+只要求 L<K 与上述相应角度分支；调用者不需要额外提供“存在代数根”、
+端点等式或导数符号。把这些定理接到几何条件的工作由本轮几何模块承担。
+
+四个上游小模块 PolynomialBoxContraction、EndpointRootData、
+PolynomialNewtonRoot、EndpointRoot 的原始源码总计 40,810 字节，全部
+独立见于固定 Git 提交。本地将经 SHA-256 对照的四份源码合成
+UpperCornerEndpointRoot.lean，保留原 MIT 协议，对 Mathlib 使用较窄导入。
+本机已重编这四个模块的根存在性与唯一性。大规模局部刚性归约不属于
+该小型依赖链。
+
+Lean 的符号论证采用 Bernstein 控制点单调性。UpperCornerExactBasis.lean
+证明 de Casteljau 逐层插值保序、保常数平移。UpperCornerExactCore.lean
+将两端边长的四张整数表与多项式值作全实数恒等核验，检查每张表在两个
+坐标上的顺序，以及两端表相应元素间至少为 1 的间隔。这给出 L<K 时
+所需的严格性，包括角度恰在分界点的情形。UpperCornerExact.lean 随后将
+两条端点多项式恒等式接入上述实际根，还证明 rootT_range、rootB_range
+和 endpoint_range。
+
+最终使用 Lean 4.36.0 单线程编译各模块。UpperCornerExactBasis、
+UpperCornerExactData、UpperCornerExactCore、UpperCornerExact 皆退出 0，
+无警告。UpperCornerEndpointRoot 退出 0，有六条上游写法提示。对
+UpperCornerExact.high、UpperCornerExact.low、UpperCornerExact.small 的
+#print axioms 均只列 propext、Classical.choice、Quot.sound。精确端点模式
+的等号存在性如需独立的本机形式化，仍需核验 K 处的实际装填。

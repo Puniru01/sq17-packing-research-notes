@@ -1,0 +1,206 @@
+{
+  "schema": "SQ17-LAST11-ROUND-RESULT-v1",
+  "status": "PARTIAL STRICT PROGRESS; ENTIRE(1,1) OPEN",
+  "S": "467553/100000",
+  "actual_mask": 3439615,
+  "canonical_mask": 1900015,
+  "labels_in_square_order": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    12,
+    7,
+    3,
+    14,
+    5,
+    18,
+    20,
+    8,
+    21,
+    9,
+    13,
+    11
+  ],
+  "target_branch_excluded": false,
+  "verified_17_unit_square_counterexample": false,
+  "whole_occupancy_classes_removed": 0,
+  "remaining_global_counts": {
+    "raw": 240420,
+    "orbits": 30278
+  },
+  "lean_run": false,
+  "strict_branch": {
+    "y0": "greater than447/500",
+    "y3": "less than378153/100000",
+    "other15": "original closed cells only"
+  },
+  "reference_center_or_parallel_angle_assumptions_added": false,
+  "finite_cover": {
+    "initial_states": 74507,
+    "surviving_states": 23782,
+    "revisions": 178,
+    "all_pairs_considered": 136,
+    "nontrivial_pairs": 76,
+    "mesh": "1/20",
+    "angle_intervals_per_square": 20,
+    "certificate": "components/finite/BRANCH50_COVER_CERTIFICATE.json",
+    "certificate_sha256": "9466cb70522b4e8418b58cadbc49cee4834252da0aa6940a9b92626037270d59",
+    "status": "complete necessary binary outer cover; nonempty before additional constraints",
+    "all17_coordinate_hulls": {
+      "0": [
+        50000,
+        105000,
+        89400,
+        129000
+      ],
+      "4": [
+        348600,
+        417553,
+        50000,
+        115000
+      ],
+      "3": [
+        50000,
+        105000,
+        338600,
+        378153
+      ],
+      "7": [
+        363600,
+        417553,
+        338600,
+        417553
+      ],
+      "1": [
+        139000,
+        189000,
+        50000,
+        141100
+      ],
+      "9": [
+        139000,
+        189000,
+        326500,
+        417553
+      ],
+      "2": [
+        50000,
+        141100,
+        154000,
+        199534
+      ],
+      "6": [
+        326500,
+        417553,
+        139000,
+        199000
+      ],
+      "12": [
+        204500,
+        259500,
+        50000,
+        143000
+      ],
+      "14": [
+        214500,
+        268067,
+        359600,
+        417553
+      ],
+      "16": [
+        329600,
+        417553,
+        209500,
+        268067
+      ],
+      "5": [
+        273000,
+        333000,
+        50000,
+        141100
+      ],
+      "15": [
+        288000,
+        338600,
+        326500,
+        417553
+      ],
+      "8": [
+        50000,
+        141100,
+        268066,
+        313000
+      ],
+      "10": [
+        143000,
+        228000,
+        199800,
+        267611
+      ],
+      "11": [
+        199830,
+        267770,
+        258800,
+        323800
+      ],
+      "13": [
+        238800,
+        323800,
+        199830,
+        267770
+      ]
+    }
+  },
+  "whole_branch_angle_necessity": {
+    "squares": [
+      0,
+      2,
+      8,
+      3
+    ],
+    "maximum_absolute_sine": "strictly greater than23/200",
+    "closed_small_angle_subbranch_excluded": true,
+    "exact_corner_count": 256,
+    "vertical_case_gap": "25553/8000000",
+    "horizontal_case_gap": "1037213/9200000",
+    "remaining_disjoint_signed_branches": 8,
+    "certificate": "components/angle/LEFT_ANGLE_CERTIFICATE.json"
+  },
+  "shared_center_nogood": {
+    "squares": [
+      3,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "necessary_rows_in_parent_system": 550,
+    "nonzero_rational_weights": 16,
+    "exact_gap": "103820504143201045783588157458219829993925205770753743731721046643975163715268967578125989/16508359866117632316375874739496880171009236748071923813960006485444416648250000000000000000",
+    "certificate": "components/shared_center/PROJECTED_NOGOOD.json",
+    "scope": "one simultaneous nine-square box/angle pattern; arbitrary other8; no individualstate deletions"
+  },
+  "controls": {
+    "reference_U_branch": [
+      3,
+      2
+    ],
+    "four_real_squares_validated": true,
+    "full17_circle_relaxation_box": "valid as circle control, already excluded for actual square pair0/2",
+    "saved_binary_tuple": "binary pair conditions pass, actual realization excluded by shared-center nogood"
+  },
+  "remainder_file": "OPEN_BRANCHES.json",
+  "safe_symmetry_transfer": {
+    "partner_mask": 3727103,
+    "map": "(x,y)->(y,x)",
+    "branch_conditions": "x0>447/500 and x3<378153/100000"
+  },
+  "other_template_images": "not automatically covered; account for L-S translations or prove per image",
+  "formal_scope": "exact arithmetic replay plus explicit mathematical derivations; not Lean-certified"
+}

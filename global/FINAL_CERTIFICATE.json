@@ -1,0 +1,236 @@
+{
+  "schema": "SQ17-PRO-FINAL-v1",
+  "task_id": "L-square-packing-cut-32a50befccc6c78550099f21",
+  "date_Asia_Shanghai": "2026-12-02",
+  "status": "seven local occupancy exclusions certified; unrestricted original theorem remains open",
+  "target_side": "467553/100000",
+  "proved_template_frame": "1169/250",
+  "independent_rotations": true,
+  "open_interiors_disjoint": true,
+  "boundary_contact_allowed": true,
+  "distinct_squares_per_selected_labels": true,
+  "cores": [
+    {
+      "name": "C0",
+      "round_discovered": 1,
+      "adopted_round": 1,
+      "labels": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "certificate": "round01/SQ17_R1_CERTIFICATE.json",
+      "cardinality": 11,
+      "mask": 2036115
+    },
+    {
+      "name": "F1",
+      "round_discovered": 2,
+      "adopted_round": 2,
+      "labels": [
+        0,
+        1,
+        4,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        22
+      ],
+      "certificate": "round02/SQ17_R2_CERTIFICATE.json",
+      "cardinality": 10,
+      "mask": 5181715
+    },
+    {
+      "name": "F2",
+      "round_discovered": 2,
+      "adopted_round": 2,
+      "labels": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "certificate": "round02/SQ17_R2_CERTIFICATE.json",
+      "cardinality": 11,
+      "mask": 2036051
+    },
+    {
+      "name": "F3",
+      "round_discovered": 2,
+      "adopted_round": 2,
+      "labels": [
+        0,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "certificate": "round02/SQ17_R2_CERTIFICATE.json",
+      "cardinality": 11,
+      "mask": 6230417
+    },
+    {
+      "name": "F4",
+      "round_discovered": 2,
+      "adopted_round": 2,
+      "labels": [
+        1,
+        4,
+        7,
+        8,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "certificate": "round02/SQ17_R2_CERTIFICATE.json",
+      "cardinality": 11,
+      "mask": 6230418
+    },
+    {
+      "name": "F5",
+      "round_discovered": 2,
+      "adopted_round": 2,
+      "labels": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "certificate": "round02/SQ17_R2_CERTIFICATE.json",
+      "cardinality": 13,
+      "mask": 4133810
+    },
+    {
+      "name": "G",
+      "round_discovered": 2,
+      "adopted_round": 3,
+      "labels": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "certificate": "round03/pending/PENDING_CORE_CERTIFICATE.json",
+      "cardinality": 15,
+      "mask": 4132725
+    }
+  ],
+  "round_increments": [
+    {
+      "round": 1,
+      "new_raw": 6156,
+      "new_orbits": 770
+    },
+    {
+      "round": 2,
+      "new_raw": 13168,
+      "new_orbits": 1647
+    },
+    {
+      "round": 3,
+      "new_raw": 80,
+      "new_orbits": 10,
+      "nature": "audit adoption of earlier candidate"
+    }
+  ],
+  "cumulative_new_vs_fifth_round": {
+    "raw": 19404,
+    "orbits": 2427
+  },
+  "remaining": {
+    "raw": 240420,
+    "orbits": 30278,
+    "representative_file": "remaining_orbits.txt",
+    "smallest_representative": 131071
+  },
+  "endpoint_control": {
+    "side": "584441261700569/125000000000000",
+    "occupied_mask": 3439615,
+    "unit_direction_checks": 17,
+    "strict_wall_checks": 68,
+    "strict_pair_checks": 136,
+    "minimum_wall_margin": "224223/2000000000000000000000",
+    "minimum_pair_margin": "224223/1000000000000000000000",
+    "labels_in_square_order": [
+      0,
+      4,
+      6,
+      2,
+      1,
+      12,
+      7,
+      3,
+      14,
+      5,
+      18,
+      20,
+      8,
+      21,
+      9,
+      13,
+      11
+    ],
+    "core_image_conflicts": {
+      "old_seven_cores": [],
+      "round1": [],
+      "round2": [],
+      "conditional_pending": []
+    }
+  },
+  "complete_proof_of_original_statement": false,
+  "lean_run": false,
+  "conditional_chain_exclusions_credited_to_global_counts": 0,
+  "pending_core_now_adopted": true,
+  "known_six_core_erratum": "R2 independent audit prose lists F3 and F4 as size12; actual sizes are11, as correctly stated in its brief and certificates.",
+  "hardened_checker": "round03/geometry/incircle_chain_verify_hardened.py",
+  "legacy_checker_issue": "R2 standalone chain checker omitted the step-count validation; its frozen3-row/2-step certificate remains valid. Use hardened R3 checker for future inputs.",
+  "structural_limit": "U=4.675530093604552<L gives a real17-square packing. Its canonical template mask1900015 must survive every valid L-only exclusion. Full targetS closure needs S-specific information."
+}

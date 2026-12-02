@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "active_row_count": 16,
+  "active_squares": [
+    3,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "all_other_eight_coefficients_zero": true,
+  "nine_box_minimum_equals_full_minimum": true,
+  "active_rows": [
+    {
+      "row": 39,
+      "weight": "11212466447/500000000000",
+      "tag": "box_3_1_upper",
+      "square_dependencies": [
+        3
+      ]
+    },
+    {
+      "row": 40,
+      "weight": "19250143783/500000000000",
+      "tag": "wall_3_0_lower",
+      "square_dependencies": [
+        3
+      ]
+    },
+    {
+      "row": 89,
+      "weight": "130997257443/1000000000000",
+      "tag": "wall_7_0_upper",
+      "square_dependencies": [
+        7
+      ]
+    },
+    {
+      "row": 148,
+      "weight": "6583755261/100000000000",
+      "tag": "box_12_1_lower",
+      "square_dependencies": [
+        12
+      ]
+    },
+    {
+      "row": 171,
+      "weight": "7679225531/62500000000",
+      "tag": "box_14_0_lower",
+      "square_dependencies": [
+        14
+      ]
+    },
+    {
+      "row": 178,
+      "weight": "10853154929/250000000000",
+      "tag": "wall_14_1_upper",
+      "square_dependencies": [
+        14
+      ]
+    },
+    {
+      "row": 200,
+      "weight": "30370638619/1000000000000",
+      "tag": "wall_16_0_upper",
+      "square_dependencies": [
+        16
+      ]
+    },
+    {
+      "row": 344,
+      "weight": "44555019447/1000000000000",
+      "tag": "pair_3_9_common_normal_0",
+      "square_dependencies": [
+        3,
+        9
+      ]
+    },
+    {
+      "row": 466,
+      "weight": "131748505507/1000000000000",
+      "tag": "pair_7_15_common_normal_0",
+      "square_dependencies": [
+        7,
+        15
+      ]
+    },
+    {
+      "row": 467,
+      "weight": "37838461991/1000000000000",
+      "tag": "pair_7_16_common_normal_0",
+      "square_dependencies": [
+        7,
+        16
+      ]
+    },
+    {
+      "row": 488,
+      "weight": "22534833391/500000000000",
+      "tag": "pair_9_10_common_normal_0",
+      "square_dependencies": [
+        9,
+        10
+      ]
+    },
+    {
+      "row": 497,
+      "weight": "3395773323/500000000000",
+      "tag": "pair_9_14_common_normal_1",
+      "square_dependencies": [
+        9,
+        14
+      ]
+    },
+    {
+      "row": 507,
+      "weight": "22534833391/500000000000",
+      "tag": "pair_10_12_common_normal_1",
+      "square_dependencies": [
+        10,
+        12
+      ]
+    },
+    {
+      "row": 524,
+      "weight": "51383864997/1000000000000",
+      "tag": "pair_12_13_common_normal_0",
+      "square_dependencies": [
+        12,
+        13
+      ]
+    },
+    {
+      "row": 541,
+      "weight": "51383864997/1000000000000",
+      "tag": "pair_13_16_common_normal_0",
+      "square_dependencies": [
+        13,
+        16
+      ]
+    },
+    {
+      "row": 542,
+      "weight": "131748505507/1000000000000",
+      "tag": "pair_14_15_common_normal_0",
+      "square_dependencies": [
+        14,
+        15
+      ]
+    }
+  ],
+  "scope": "same exact contradiction excludes this9-square box/angle pattern regardless of other8; not single-state deletions"
+}

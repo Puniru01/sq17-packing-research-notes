@@ -1,0 +1,1012 @@
+{
+  "result": "PASS",
+  "scope": "full-cell necessary constraints and rigorous thin-strip subbranch exclusions; zero complete occupancy classes excluded",
+  "S": "467553/100000",
+  "L": "1169/250",
+  "U": "584441261700569/125000000000000",
+  "L_minus_S": "47/100000",
+  "U_minus_S": "11700569/125000000000000",
+  "actual_square_labels": [
+    0,
+    4,
+    6,
+    2,
+    1,
+    12,
+    7,
+    3,
+    14,
+    5,
+    18,
+    20,
+    8,
+    21,
+    9,
+    13,
+    11
+  ],
+  "actual_mask": 3439615,
+  "canonical_mask": 1900015,
+  "canonical_square_labels": [
+    3,
+    15,
+    13,
+    2,
+    1,
+    7,
+    12,
+    0,
+    5,
+    14,
+    20,
+    18,
+    11,
+    19,
+    10,
+    6,
+    8
+  ],
+  "images": [
+    {
+      "name": "identity",
+      "swap": 0,
+      "reflected_coordinates": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "mask": 3439615,
+      "square_ordered_labels": [
+        0,
+        4,
+        6,
+        2,
+        1,
+        12,
+        7,
+        3,
+        14,
+        5,
+        18,
+        20,
+        8,
+        21,
+        9,
+        13,
+        11
+      ],
+      "preserves_frozen_labels_and_S_frame": true,
+      "true_S_translation_from_frozen": [
+        "0",
+        "0"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "reflect_y",
+      "swap": 0,
+      "reflected_coordinates": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        3,
+        0,
+        1,
+        5,
+        4,
+        14,
+        15,
+        9,
+        8,
+        10,
+        11,
+        13,
+        12,
+        6,
+        7,
+        17,
+        16,
+        18,
+        20,
+        19,
+        21,
+        23,
+        22
+      ],
+      "mask": 2947967,
+      "square_ordered_labels": [
+        2,
+        5,
+        14,
+        0,
+        3,
+        13,
+        15,
+        1,
+        6,
+        4,
+        18,
+        19,
+        9,
+        21,
+        8,
+        12,
+        11
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "0",
+        "-47/100000"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "reflect_x",
+      "swap": 0,
+      "reflected_coordinates": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        0,
+        3,
+        2,
+        12,
+        13,
+        7,
+        6,
+        8,
+        9,
+        11,
+        10,
+        4,
+        5,
+        15,
+        14,
+        22,
+        23,
+        21,
+        19,
+        20,
+        18,
+        16,
+        17
+      ],
+      "mask": 3454975,
+      "square_ordered_labels": [
+        1,
+        12,
+        7,
+        3,
+        0,
+        4,
+        6,
+        2,
+        15,
+        13,
+        21,
+        20,
+        8,
+        18,
+        9,
+        5,
+        10
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "-47/100000",
+        "0"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "half_turn",
+      "swap": 0,
+      "reflected_coordinates": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        2,
+        1,
+        0,
+        13,
+        12,
+        15,
+        14,
+        9,
+        8,
+        11,
+        10,
+        5,
+        4,
+        7,
+        6,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16
+      ],
+      "mask": 2947007,
+      "square_ordered_labels": [
+        3,
+        13,
+        15,
+        1,
+        2,
+        5,
+        14,
+        0,
+        7,
+        12,
+        21,
+        19,
+        9,
+        18,
+        8,
+        4,
+        10
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "-47/100000",
+        "-47/100000"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "diagonal_swap",
+      "swap": 1,
+      "reflected_coordinates": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        2,
+        1,
+        3,
+        6,
+        7,
+        4,
+        5,
+        10,
+        11,
+        8,
+        9,
+        14,
+        15,
+        12,
+        13,
+        16,
+        22,
+        19,
+        18,
+        21,
+        20,
+        17,
+        23
+      ],
+      "mask": 3727103,
+      "square_ordered_labels": [
+        0,
+        6,
+        4,
+        1,
+        2,
+        14,
+        5,
+        3,
+        12,
+        7,
+        19,
+        21,
+        10,
+        20,
+        11,
+        15,
+        9
+      ],
+      "preserves_frozen_labels_and_S_frame": true,
+      "true_S_translation_from_frozen": [
+        "0",
+        "0"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "quarter_turn_cw",
+      "swap": 1,
+      "reflected_coordinates": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        0,
+        3,
+        1,
+        14,
+        15,
+        5,
+        4,
+        10,
+        11,
+        9,
+        8,
+        6,
+        7,
+        13,
+        12,
+        17,
+        23,
+        20,
+        18,
+        21,
+        19,
+        16,
+        22
+      ],
+      "mask": 3730943,
+      "square_ordered_labels": [
+        2,
+        14,
+        5,
+        3,
+        0,
+        6,
+        4,
+        1,
+        13,
+        15,
+        20,
+        21,
+        10,
+        19,
+        11,
+        7,
+        8
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "0",
+        "-47/100000"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "quarter_turn_ccw",
+      "swap": 1,
+      "reflected_coordinates": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        3,
+        0,
+        2,
+        7,
+        6,
+        12,
+        13,
+        11,
+        10,
+        8,
+        9,
+        15,
+        14,
+        4,
+        5,
+        22,
+        16,
+        19,
+        21,
+        18,
+        20,
+        23,
+        17
+      ],
+      "mask": 1900255,
+      "square_ordered_labels": [
+        1,
+        7,
+        12,
+        0,
+        3,
+        15,
+        13,
+        2,
+        4,
+        6,
+        19,
+        18,
+        11,
+        20,
+        10,
+        14,
+        9
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "-47/100000",
+        "0"
+      ],
+      "true_U_packing_control": "PASS"
+    },
+    {
+      "name": "antidiagonal",
+      "swap": 1,
+      "reflected_coordinates": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        1,
+        2,
+        0,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        23,
+        17,
+        20,
+        21,
+        18,
+        19,
+        22,
+        16
+      ],
+      "mask": 1900015,
+      "square_ordered_labels": [
+        3,
+        15,
+        13,
+        2,
+        1,
+        7,
+        12,
+        0,
+        5,
+        14,
+        20,
+        18,
+        11,
+        19,
+        10,
+        6,
+        8
+      ],
+      "preserves_frozen_labels_and_S_frame": false,
+      "true_S_translation_from_frozen": [
+        "-47/100000",
+        "-47/100000"
+      ],
+      "true_U_packing_control": "PASS"
+    }
+  ],
+  "true_S_frame_safe_mask_pairs": [
+    [
+      1900015,
+      2947007
+    ],
+    [
+      1900255,
+      2947967
+    ],
+    [
+      3439615,
+      3727103
+    ],
+    [
+      3454975,
+      3730943
+    ]
+  ],
+  "strict_interior_label_drift_control": {
+    "true_S_map": "(S-y,S-x)",
+    "source": [
+      "1197059/600000",
+      "7/2"
+    ],
+    "target": [
+      "117553/100000",
+      "1608259/600000"
+    ],
+    "source_unique_label": 5,
+    "frozen_expected_label": 14,
+    "actual_target_unique_label": 10,
+    "unit_square_direction": [
+      "1",
+      "0"
+    ],
+    "real_one_square_at_S": "PASS"
+  },
+  "real_U_control": {
+    "wall_margin": "224223/2000000000000000000000",
+    "pair_margin": "224223/1000000000000000000000",
+    "wall_margin_if_reused_at_S": "-187209103775777/2000000000000000000000",
+    "all_eight_true_U_images": "PASS"
+  },
+  "chains": [
+    {
+      "name": "bottom",
+      "labels": [
+        0,
+        4,
+        8,
+        12,
+        1
+      ],
+      "square_indices": [
+        0,
+        1,
+        12,
+        5,
+        4
+      ],
+      "true_S_center_boxes": [
+        [
+          "1/2",
+          "129/100",
+          "1/2",
+          "129/100"
+        ],
+        [
+          "129/100",
+          "2993/1500",
+          "1/2",
+          "1411/1000"
+        ],
+        [
+          "2993/1500",
+          "4021/1500",
+          "1/2",
+          "143/100"
+        ],
+        [
+          "4021/1500",
+          "1693/500",
+          "1/2",
+          "1411/1000"
+        ],
+        [
+          "1693/500",
+          "417553/100000",
+          "1/2",
+          "129/100"
+        ]
+      ],
+      "actual_axis_requirement": "every signed separating unit normal has nx > 1/20",
+      "edge_certificates": [
+        {
+          "max_dx": "2243/1500",
+          "max_abs_dy": "911/1000",
+          "strict_slack_at_nx_one_twentieth": "427/30000"
+        },
+        {
+          "max_dx": "1043/750",
+          "max_abs_dy": "93/100",
+          "strict_slack_at_nx_one_twentieth": "7/15000"
+        },
+        {
+          "max_dx": "1043/750",
+          "max_abs_dy": "93/100",
+          "strict_slack_at_nx_one_twentieth": "7/15000"
+        },
+        {
+          "max_dx": "448459/300000",
+          "max_abs_dy": "911/1000",
+          "strict_slack_at_nx_one_twentieth": "85541/6000000"
+        }
+      ]
+    },
+    {
+      "name": "top",
+      "labels": [
+        2,
+        5,
+        9,
+        13,
+        3
+      ],
+      "square_indices": [
+        3,
+        9,
+        14,
+        15,
+        7
+      ],
+      "true_S_center_boxes": [
+        [
+          "1/2",
+          "129/100",
+          "1693/500",
+          "417553/100000"
+        ],
+        [
+          "129/100",
+          "2993/1500",
+          "653/200",
+          "417553/100000"
+        ],
+        [
+          "2993/1500",
+          "4021/1500",
+          "1623/500",
+          "417553/100000"
+        ],
+        [
+          "4021/1500",
+          "1693/500",
+          "653/200",
+          "417553/100000"
+        ],
+        [
+          "1693/500",
+          "417553/100000",
+          "1693/500",
+          "417553/100000"
+        ]
+      ],
+      "actual_axis_requirement": "every signed separating unit normal has nx > 1/20",
+      "edge_certificates": [
+        {
+          "max_dx": "2243/1500",
+          "max_abs_dy": "91053/100000",
+          "strict_slack_at_nx_one_twentieth": "4411/300000"
+        },
+        {
+          "max_dx": "1043/750",
+          "max_abs_dy": "92953/100000",
+          "strict_slack_at_nx_one_twentieth": "281/300000"
+        },
+        {
+          "max_dx": "1043/750",
+          "max_abs_dy": "92953/100000",
+          "strict_slack_at_nx_one_twentieth": "281/300000"
+        },
+        {
+          "max_dx": "448459/300000",
+          "max_abs_dy": "91053/100000",
+          "strict_slack_at_nx_one_twentieth": "88361/6000000"
+        }
+      ]
+    }
+  ],
+  "chain_coverage_all_eight_images": "direct chain-subset checks plus only the true-S-safe diagonal swap",
+  "strip_constraint": {
+    "vertical_range_squared_lower_bound": "24904792191/160000000000",
+    "exact_vertical_range": "sqrt(24904792191)/400000",
+    "bottom_max_y_lower_bound": "1/2+sqrt(24904792191)/400000",
+    "top_min_y_upper_bound": "S-1/2-sqrt(24904792191)/400000",
+    "rational_bottom_max_y_strictly_greater": "447/500",
+    "rational_top_min_y_strictly_less": "378153/100000",
+    "strict_squared_chain_gap_at_height_197_over_500": "67032191/10000000000"
+  },
+  "incircle_relaxation_witness": {
+    "status": "RELAXATION ONLY, not a verified square packing",
+    "centers": [
+      [
+        "7/10",
+        "7/10"
+      ],
+      [
+        "17/10",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "17/10"
+      ],
+      [
+        "1/2",
+        "417553/100000"
+      ],
+      [
+        "417553/100000",
+        "1/2"
+      ],
+      [
+        "62769/20000",
+        "1/2"
+      ],
+      [
+        "417553/100000",
+        "3/2"
+      ],
+      [
+        "417553/100000",
+        "417553/100000"
+      ],
+      [
+        "352101/500000",
+        "1352101/500000"
+      ],
+      [
+        "1436043/1000000",
+        "3388043/1000000"
+      ],
+      [
+        "1556737/1000000",
+        "264117/125000"
+      ],
+      [
+        "2288579/1000000",
+        "2796777/1000000"
+      ],
+      [
+        "2310483/1000000",
+        "22007/15625"
+      ],
+      [
+        "378391/125000",
+        "84421/40000"
+      ],
+      [
+        "93893/40000",
+        "417553/100000"
+      ],
+      [
+        "1622537/500000",
+        "1686247/500000"
+      ],
+      [
+        "417553/100000",
+        "130673/50000"
+      ]
+    ],
+    "assigned_labels": [
+      0,
+      4,
+      6,
+      2,
+      1,
+      12,
+      7,
+      3,
+      14,
+      5,
+      18,
+      20,
+      8,
+      21,
+      9,
+      13,
+      11
+    ],
+    "minimum_wall_gap": "0",
+    "minimum_squared_pair_gap": "0",
+    "tangent_disk_pairs": [
+      [
+        4,
+        6
+      ]
+    ],
+    "first_failed_local_inequality": "abs(x_0-reference_x_0)<=1/100",
+    "strict_excess_over_local_bound": "379999999999999775777/2000000000000000000000"
+  },
+  "nondegenerate_incircle_surviving_box": {
+    "status": "RELAXATION ONLY; every center choice satisfies circle, wall and cell constraints; square SAT not certified",
+    "boxes_in_square_order": [
+      [
+        "69999/100000",
+        "70001/100000",
+        "69999/100000",
+        "70001/100000"
+      ],
+      [
+        "169999/100000",
+        "170001/100000",
+        "50099/100000",
+        "50101/100000"
+      ],
+      [
+        "50099/100000",
+        "50101/100000",
+        "169999/100000",
+        "170001/100000"
+      ],
+      [
+        "50099/100000",
+        "50101/100000",
+        "104363/25000",
+        "208727/50000"
+      ],
+      [
+        "104363/25000",
+        "208727/50000",
+        "50099/100000",
+        "50101/100000"
+      ],
+      [
+        "78461/25000",
+        "156923/50000",
+        "50099/100000",
+        "50101/100000"
+      ],
+      [
+        "104363/25000",
+        "208727/50000",
+        "150199/100000",
+        "150201/100000"
+      ],
+      [
+        "104363/25000",
+        "208727/50000",
+        "104363/25000",
+        "208727/50000"
+      ],
+      [
+        "11003/15625",
+        "176053/250000",
+        "42253/15625",
+        "676053/250000"
+      ],
+      [
+        "1436033/1000000",
+        "1436053/1000000",
+        "3388033/1000000",
+        "3388053/1000000"
+      ],
+      [
+        "1556727/1000000",
+        "1556747/1000000",
+        "1056463/500000",
+        "1056473/500000"
+      ],
+      [
+        "2288569/1000000",
+        "2288589/1000000",
+        "2796767/1000000",
+        "2796787/1000000"
+      ],
+      [
+        "2310473/1000000",
+        "2310493/1000000",
+        "704219/500000",
+        "704229/500000"
+      ],
+      [
+        "1513559/500000",
+        "1513569/500000",
+        "422103/200000",
+        "422107/200000"
+      ],
+      [
+        "469463/200000",
+        "469467/200000",
+        "104363/25000",
+        "208727/50000"
+      ],
+      [
+        "405633/125000",
+        "811271/250000",
+        "843121/250000",
+        "421563/125000"
+      ],
+      [
+        "104363/25000",
+        "208727/50000",
+        "52269/20000",
+        "261347/100000"
+      ]
+    ],
+    "box_convention": [
+      "xmin",
+      "xmax",
+      "ymin",
+      "ymax"
+    ],
+    "uniform_half_width": "1/100000",
+    "minimum_wall_margin": "99/100000",
+    "minimum_squared_pair_gap": "4902401/2500000000",
+    "all_eight_adjacent_chain_radial_relaxed_normals_have_nx_greater_than_one_twentieth": true,
+    "minimum_radial_squared_comparison_slack": "147869817663567/1000000000000",
+    "first_failed_local_inequality": "abs(x_0-reference_x_0)<=1/100",
+    "minimum_excess_over_local_bound": "379979999999999775777/2000000000000000000000"
+  },
+  "three_square_true_S_control": {
+    "poses": [
+      [
+        "7/10",
+        "7/10",
+        "1",
+        "0"
+      ],
+      [
+        "17/10",
+        "1/2",
+        "1",
+        "0"
+      ],
+      [
+        "1/2",
+        "17/10",
+        "1",
+        "0"
+      ]
+    ],
+    "labels": [
+      0,
+      4,
+      6
+    ],
+    "wall_margin": "0",
+    "pair_margin": "0"
+  },
+  "endpoint_pair_true_S_control": {
+    "poses": [
+      [
+        "1/2",
+        "417553/100000",
+        "1",
+        "0"
+      ],
+      [
+        "3/2",
+        "417553/100000",
+        "1",
+        "0"
+      ]
+    ],
+    "assigned_labels": [
+      2,
+      5
+    ],
+    "wall_margin": "0",
+    "pair_margin": "0",
+    "possible_signed_axis": [
+      "1",
+      "0"
+    ],
+    "nominal_u_axis_from_chosen_horizontal_v": [
+      "0",
+      "-1"
+    ]
+  },
+  "coverage": "thin-bottom and thin-top closed subbranches excluded; their open complements retained; no local-box or common-direction bridge established"
+}

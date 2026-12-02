@@ -1,0 +1,249 @@
+{
+  "description": "Unmodified copies from the original SQ17_PRO_FINAL research round05/round06 and supplied critical delta round07-local.",
+  "sources": [
+    {
+      "path": "source/square-packing-467553-round05/CentralCertificate.lean",
+      "sha256": "79fd6896b3c195b7edbcb1934be4aa16bc54d33da3806a22c14d4734c7724fd1"
+    },
+    {
+      "path": "source/square-packing-467553-round05/CentralGeometry.lean",
+      "sha256": "0d03fe6533b66c589a32688fb04e448c2fe56d5ff1cf912ceefe02f316bb2103"
+    },
+    {
+      "path": "source/square-packing-467553-round05/CentralGrid.lean",
+      "sha256": "2009740f8f0a3704396f0bb367249141a24ba40b00fd0d7aa6a26375c7d3a732"
+    },
+    {
+      "path": "source/square-packing-467553-round05/FrozenChainAngle.lean",
+      "sha256": "168bb789b933548a38d46da2240ac27d44df68f3575d3dfd036d1cbe51b34755"
+    },
+    {
+      "path": "source/square-packing-467553-round05/FrozenInterior.lean",
+      "sha256": "e11b360554ef2f4e512a313076c0e30958ff7074ecfd57ecdd1f35cfe0894f0b"
+    },
+    {
+      "path": "source/square-packing-467553-round05/LEAN_RECEIPT.txt",
+      "sha256": "e0605195e75638e3a6ea46394de110fc7239269832ff90b4e1e7dfa280df78c2"
+    },
+    {
+      "path": "source/square-packing-467553-round05/NEAR_ENDPOINT_LAYOUT.png",
+      "sha256": "7d9e5fe0712ea6f057c56293c50ca495a7d1bc5bdea354f1bad7c0c34caa25fe"
+    },
+    {
+      "path": "source/square-packing-467553-round05/NearEndpoint.lean",
+      "sha256": "89379fd108315e22905d5d45183878b43d11c861b8f45fed4270ffb23b323792"
+    },
+    {
+      "path": "source/square-packing-467553-round05/POLYGON_WALL_FILTER.txt",
+      "sha256": "77648d6f798cbb797797dd4908f0ee5de04b3c9e06337a3051465eaa67b5a23c"
+    },
+    {
+      "path": "source/square-packing-467553-round05/ProjectionObstruction.lean",
+      "sha256": "ccb711897f3bb62b7baa45d957e618757aa30263374486957b4e3f12af16325f"
+    },
+    {
+      "path": "source/square-packing-467553-round05/ROUND_05_REPORT.txt",
+      "sha256": "f94c9ff461b33979ed3c2d8eda4b9992c3bbe5c2cc8bbe9621631071f6ee98ee"
+    },
+    {
+      "path": "source/square-packing-467553-round05/RelaxedWitness.lean",
+      "sha256": "00f4d2931f00c9db9c7a6d8189413498e41e6b85be303971ab8c120c1c9b179e"
+    },
+    {
+      "path": "source/square-packing-467553-round05/check_lean.py",
+      "sha256": "dcfe21632f5420a2493bff459f8706b71624a427ab241a9b83291c9a8970f4d8"
+    },
+    {
+      "path": "source/square-packing-467553-round05/contact_branch.py",
+      "sha256": "859fa2a43fd9497fb5f04802ff97b5cbd8cb39e92cb0721a11f55f2f7cea4ff9"
+    },
+    {
+      "path": "source/square-packing-467553-round05/generate_central_traces.py",
+      "sha256": "a4edaaa3f6ebda14f9023958bf22f11ec59d93c8719c08db709852228b5fa774"
+    },
+    {
+      "path": "source/square-packing-467553-round05/inner_six.py",
+      "sha256": "ee5fa43106541bd3b0b2a40ddc9b008af596e1b4836e6990cba59f715a4c6a95"
+    },
+    {
+      "path": "source/square-packing-467553-round05/near_endpoint.py",
+      "sha256": "5d4806d12e6d82b4866538e19d514fadd6d6815f9597395847437e0be3f8f9ea"
+    },
+    {
+      "path": "source/square-packing-467553-round05/polygon_wall_filter.py",
+      "sha256": "4fc2b0e2cba0a8371e57a938e782cba531d52082cfbdaf5f1a98732468774a42"
+    },
+    {
+      "path": "source/square-packing-467553-round05/relaxed_centers.py",
+      "sha256": "e99d67f77f86231157ceb68f8ce0330300dcab796e9d6f6b2fce3be173a7b7d4"
+    },
+    {
+      "path": "source/square-packing-467553-round05/replay_square_filter.py",
+      "sha256": "e2860873f2f7e9e4a938e678c02bd3d3cf8f322bb564e9b0e702080e53d35dd5"
+    },
+    {
+      "path": "source/square-packing-467553-round05/rotation_cell_filter.js",
+      "sha256": "f8ca5047cb929ace8639b5f8fef8d40fc48cdc848b525393b9e9be563cfdaa85"
+    },
+    {
+      "path": "source/square-packing-467553-round05/wall_core_counts.py",
+      "sha256": "2777a8af47dbe532d99bc39a79c694202d160ae255656e4669e316cbf28d4d8a"
+    },
+    {
+      "path": "source/square-packing-467553-round06/CornerLayout.lean",
+      "sha256": "d1070bdf35fbb0ed4a1bae2244996be1e317e1ea8ebe15aa16e0072c3f471f21"
+    },
+    {
+      "path": "source/square-packing-467553-round06/CornerProjection.lean",
+      "sha256": "ea6a001b82555f839faf34f5d354cf89576e864f0f44371eee1963d02fd2ba81"
+    },
+    {
+      "path": "source/square-packing-467553-round06/CriticalFamily.lean",
+      "sha256": "bee6c3b331d5bfba877ac1746913d15e32b8547c57f1b271bc88b0a9d561b61a"
+    },
+    {
+      "path": "source/square-packing-467553-round06/ExactCriticalFamily.lean",
+      "sha256": "6b5b371ec452da30d70f0c83de48dd36eacbaf9eed8293f38f257a5335f619cc"
+    },
+    {
+      "path": "source/square-packing-467553-round06/FOUR_BLUE.txt",
+      "sha256": "5e76c1fed83d7c45c555a30522ba87cac5be980a890c41243f0ecd7a7a37b093"
+    },
+    {
+      "path": "source/square-packing-467553-round06/LEAN_RECEIPT.txt",
+      "sha256": "5f3e43fabb31c13d08b7b63380e3da417093f06cef5b342cb976cf8ebd72b575"
+    },
+    {
+      "path": "source/square-packing-467553-round06/RIGHT_CORNER.txt",
+      "sha256": "f562d58072d76ecdb282fd2c9b66fa0ffa855b1283c4b9a74ba38bff63e168d1"
+    },
+    {
+      "path": "source/square-packing-467553-round06/RIGHT_CORNER_CONTACTS.png",
+      "sha256": "22446a93e1d553e0cc0ea34b9a94779f6eb0377dcaded48176895cb287d0521d"
+    },
+    {
+      "path": "source/square-packing-467553-round06/ROUND_06_REPORT.txt",
+      "sha256": "acc396bf9a24d2786266f64f9587ed712cec0a459a4a6d779c54d351c418628e"
+    },
+    {
+      "path": "source/square-packing-467553-round06/THREE_BLUE.txt",
+      "sha256": "b432364aca2d382d753ce3f49615bff3e5f82992f49793ebfbee20818a1e3257"
+    },
+    {
+      "path": "source/square-packing-467553-round06/THREE_BLUE_LAYOUT.png",
+      "sha256": "68a9530e0e1fe4204a5369a982f18c5bf5386a013e3f4995e49859494f82f5cb"
+    },
+    {
+      "path": "source/square-packing-467553-round06/TRUSTED_BRANCH.txt",
+      "sha256": "4d8c530be128d4cc7e3ef43fe660a52758e5efc94e7e23a4571bff183d5f4430"
+    },
+    {
+      "path": "source/square-packing-467553-round06/TwoStepSupport.lean",
+      "sha256": "199f574bac597eb3f99a060e75bf4edcb4745bf5ff94e87e699050ea1e1476b3"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerAngleData.lean",
+      "sha256": "5b07cff212e3bc00d4f61352c7f27ef963e5bd19ffe1b29634c22cbda8dd6afa"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerAngles.lean",
+      "sha256": "c4d0083af095716393d14c7dddcd542ca3128d9680e520efd496b22bebf7664b"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerEndpointRoot.lean",
+      "sha256": "5562a0b6465f267c16084837ef759aaf1a1360da416c19fd545814e271239e13"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerExact.lean",
+      "sha256": "880b039e2fbbc0a48513ec002121380f0d541d1958ec9849b9c84a906ef95839"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerExactBasis.lean",
+      "sha256": "e58645258debab48eb6b641384644632c9af3c476733031a5c206f4433595d72"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerExactCore.lean",
+      "sha256": "1742f2f674e0d7ebef3e4256bdb3bd2d6720df26083743519cff5cf449df4692"
+    },
+    {
+      "path": "source/square-packing-467553-round06/UpperCornerExactData.lean",
+      "sha256": "c5ac6eaa8f44b222ee569a89caacec85236bf529138f75df2cb6716eb6736d4a"
+    },
+    {
+      "path": "source/square-packing-467553-round06/check_round06.py",
+      "sha256": "ee9776e913df02104bb439620ff344d97746f75e4e91710ae0466b71f4bc79aa"
+    },
+    {
+      "path": "source/square-packing-467553-round06/corner_bernstein.py",
+      "sha256": "8d19a2b86708f819483e55a122c7d4281ccc37666b921e1daed4cb3a9bde5abd"
+    },
+    {
+      "path": "source/square-packing-467553-round06/corner_modes.py",
+      "sha256": "f68c59de87c3d18a26263206ad2c7c3c66546418ce4e818d1544a04900ac82cb"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_center_boxes.py",
+      "sha256": "919d786c1e02108aca09069f9be56e6c423c324ba317c809541aa1b18e1e2a99"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_endpoint_attainment.txt",
+      "sha256": "211e52264dcebb95cda21371df05faf87dee1c8dd93028a933b475ee7da5d963"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_endpoint_witness.py",
+      "sha256": "b6ad6829b1e2f87d9585761688f898c7dbf23b64ec71c133fc1fd5a6ed9a1c81"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_free_blue12.py",
+      "sha256": "3f653b1b03d7c04939ac8b1f665223efbdc0b5ebedd3c0ff63005be12456e746"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_free_blue12.txt",
+      "sha256": "c1fa8e91e71b80a923a789a4ba666a2f2c86479dfb42746fcfed58eee3608fa6"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_geometric_mode.txt",
+      "sha256": "a7473f63c11b423305ea825171681941fd4e95c775d8414c205aa9153962c96e"
+    },
+    {
+      "path": "source/square-packing-467553-round06/dual_mode.py",
+      "sha256": "609c880975835126b272908dc7785be5baa41a2c8259cf5e5c05cfe58d0616f9"
+    },
+    {
+      "path": "source/square-packing-467553-round06/endpoint_angle_tables.py",
+      "sha256": "e7653d3bde6cf573d393cb0dff25dae75d26f13d990ca0bd96a47e00c7e9bcea"
+    },
+    {
+      "path": "source/square-packing-467553-round06/endpoint_exact_mode.py",
+      "sha256": "651b88e5f7e44e0e9bf8c6d506fde768e5ed73946fc21c3c2049c2b60e8c0a61"
+    },
+    {
+      "path": "source/square-packing-467553-round06/endpoint_exact_tables.py",
+      "sha256": "b732c091f216ef6382f2a77056b7c9bbb6c75a5919f1a4091d789950ebe7722e"
+    },
+    {
+      "path": "source/square-packing-467553-round06/free_blue8.py",
+      "sha256": "82b9f47dbc90cf7f4a19070f939b8ef10c65359ca8886b805a97e0559327f27c"
+    },
+    {
+      "path": "source/square-packing-467553-round06/free_corner_neighbors.py",
+      "sha256": "41fee1ef6a1686060855ccb1032eb4ada4b925d7849ee2b2b55ec03f41842376"
+    },
+    {
+      "path": "source/square-packing-467553-round06/free_middle_blocks.py",
+      "sha256": "73ffb9da6f840e7bf20d3c8c2ca9e6eb7df17a3d7fe0186663dbdb9d07dd55d7"
+    },
+    {
+      "path": "source/square-packing-467553-round06/independent_blue_witness.py",
+      "sha256": "abb4f707157c35171814c194984591a7b7c89d914360b78a486eb7876dcd3a90"
+    },
+    {
+      "path": "source/square-packing-467553-round07-local/FREE11_LOW.txt",
+      "sha256": "fd3cc6fdaa6e4186cf7ff3cd4ab90c95ae062176ea01702366161ae2323c71fe"
+    },
+    {
+      "path": "source/square-packing-467553-round07-local/free11_low.py",
+      "sha256": "7d43b97752059197fa77275b756532f29a0b358958890f7d6f01b0c4e973b14d"
+    }
+  ]
+}

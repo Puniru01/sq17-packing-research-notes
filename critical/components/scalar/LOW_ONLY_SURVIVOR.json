@@ -1,0 +1,15 @@
+{
+  "status": "scalar lower-chain relaxation only; not a true packing",
+  "closed_t_interval": [
+    "90511/250000",
+    "362044001/1000000000"
+  ],
+  "closed_relative_half_angle_interval": [
+    "-3/50000000",
+    "-1/25000000"
+  ],
+  "G_plus_0.35_abs_sin_upper": "-204364185729503407877783/17673060280250063623017008900000",
+  "square11_vs_anchor_y_component_gap_lower": "43446207066995599950000000/706922411662556131700858660088001",
+  "three_blue_necessary_gap_cap": "13/5000000000",
+  "new_scalar_bridge_excludes_this_box": true
+}

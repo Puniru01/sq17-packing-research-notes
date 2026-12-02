@@ -1,0 +1,86 @@
+正方形装填研究台 · 17 个单位正方形 · 第一轮
+2026-12-01（北京时间）
+
+一、题面与投稿状态
+
+任务编号 L-square-packing-cut-32a50befccc6c78550099f21。
+公开接口在 21:11:19 显示 proved=false、resolved=false、refutation=null、
+claims_closed=false、active_claims=0、pending_verifications=0，当时为 1167 分。
+本题开放完整证明的提交。takes_cuts=false 表示停止新增拆题。已登记的一组拆法有两个子题，
+把第 0 块中心通过容器对称移到八分之一区域已经证明，在该区域中排除全部装填仍未通过。
+正式投稿要先取得本题的 prove 租约，再交指定 Lean 文件。本轮为本地试研。
+
+容器是 [0,S]²，S=467553/100000。17 个单位正方形各自有实数中心 (x,y) 和实数方向
+(a,b)，满足 a²+b²=1。它们必须全部落在容器内，任意两块的开内部不相交，允许边界接触。
+要求证明这样的配置不存在。ProjectionChains.lean 的 frozen_statement_iff 直接使用官网
+返回的 Lean 原式，以 Iff.rfl 核实它与本轮使用的无限制装填定义逐项相符。
+
+二、由 17 块得到同一方向上的五块链
+
+令 hᵢ=|aᵢ|+|bᵢ|，wᵢ=1/hᵢ。归一化给出 1≤hᵢ≤√2。每块的水平、垂直投影均长 hᵢ，
+内部含一个中心相同、平行容器边、边长 wᵢ 的开正方形。后一事实可由两个旋转坐标的
+绝对值直接验证，如果 |Δx|、|Δy| 都小于 wᵢ/2，两项投影的绝对值都小于 1/2。
+
+对内接方块，若 i 的右端不超过 j 的左端，就记 i 在横向先于 j。纵向同理。任意一对
+内接方块至少在一个方向上有先后，否则两个开横区间和两个开纵区间都分别有交点，
+组合成一个共同内点。给每块记录两项整数，即以它为末端的最长横链与最长纵链的长度。
+任意两块至少有一项不同。如果两个方向的最长链都只到 4，就最多只能标记 4×4=16 块。
+所以有五块 i₁,…,i₅ 沿同一坐标依次分离。
+
+利用首尾两块原正方形到容器边的距离约束，沿这条链相加得到
+
+  S ≥ (hᵢ₁+wᵢ₁)/2 + wᵢ₂+wᵢ₃+wᵢ₄ + (hᵢ₅+wᵢ₅)/2。
+
+由于 h+1/h≥2，有三个不同方块满足 wᵢ₂+wᵢ₃+wᵢ₄ ≤ S−2。这个结论对任意容器
+边长 S 成立，已由 three_widths 核验。
+
+三、在冻结边长处得到的结论
+
+1. 把偏角定义为正方形一条边与最近的容器轴之间的夹角，取值在 0° 和 45° 之间。
+   最大的 h 至少为 3/(S−2)=1.1212731683…。排除任何指定的一块后，还有一块的 h
+   至少为 2/(S−2−1/√2)=1.0160416626…。所以从大到小排的前两个偏角分别至少约为
+   7.45358° 和 0.92665°。这两个门槛来自已核验的 two_width_thresholds，十进制数为近似。
+
+2. 若除 e 以外的 16 块都平行容器边，就必须有 S≥4+wₑ≥4+1/√2。
+   这个下界及其在冻结边长处的排除已由 Lean 核验。4+1/√2=4.707106781…，
+   比 4.67553 大约 0.031576781。此特例的下界可以达到，以下为纸面构造。
+   在大正方形四角各放一个由四个平行单位正方形拼成的 2×2 方阵，正中放一块旋转
+   45° 的单位正方形。以容器中心为原点，任一角方阵中的点都满足
+   |x|,|y|≥(S−4)/2。当 S=4+1/√2 时，角方阵满足 |x|+|y|≥1/√2，而中央方块的
+   开内部满足 |x|+|y|<1/√2。各方阵与中央方块只可能在边界接触。
+
+3. 同一方向上若有六块成链，沿链相加给出 S≥2+4/√2=4.828427…，超过题面边长。在假想装填中，
+   最长横链、纵链长度的有序对只可能是 (4,5)、(5,4)、(5,5)。如果仅有两块倾斜，
+   每条五块链的中间三块都必须同时包含这两块，否则中间宽度之和至少为 2+1/√2。
+
+四、为何还不能提交整题
+
+只保留内接方块的分离条件会丢失信息。取 17 块同向 45° 方块，依次取 5×4 网格前
+17 个中心，每轴格点坐标为 3/4+3k/4（横向 k=0,…,4，纵向 k=0,…,3）。
+这些原方块都满足容器边界条件，且所有内接方块都互不相交，因为 1/√2<3/4。
+但横向相邻的两块原方块含有同一个中心连线中点。这个例子说明继续细化内接方块
+的分离本身无法排除全部配置。若继续，应在已强制出现的五块链上加入原旋转方块
+四个候选法向上的精确分离条件，检查链与其余方块之间的相容性。
+
+外部 sq17-lean 已发布完整最优性定理，给出的临界边长约为 4.675530093604551，
+比冻结常数大约 0.000000093604551。作者记录了 13,343 条 native_decide 计算事实。
+研究台禁止此种验证方式。社区已提供精确有理常数比较，并把全局最优性写作假设
+hopt。这次核查没有找到可在研究台提交的无条件整题证明。
+
+五、本地核验
+
+文件 ProjectionChains.lean，Lean 4.36.0，使用项目锁定的本地 Mathlib。整个文件编译
+退出码为 0，无警告。文件末尾对三块宽度界、两个宽度门槛、固定旋转下界、冻结常数
+特例和题面等价这五个定理分别运行 #print axioms，均只列出
+propext、Classical.choice、Quot.sound。四角构造、六块链推论及内接方块反例在本报告中给出纸面证明。
+具备本项目环境时，在 goldbach-work/lean 目录可以用以下命令复核
+lake env lean ../../research-work/square-packing-467553-round01/ProjectionChains.lean
+
+公开题目 https://www.goldbach.tech/problems/square-packing/?lang=zh&lemma=L-square-packing-cut-32a50befccc6c78550099f21
+官方题面与状态 https://www.movan.tech/goldbach/problems/square-packing/api/task?lemma=L-square-packing-cut-32a50befccc6c78550099f21
+研究台提交规则 https://www.movan.tech/goldbach/problems/square-packing/join-zh.txt
+完整外部证明 https://github.com/ofitzharding/sq17-lean/releases/tag/v1.0.0
+外部证明所用计算方式 https://github.com/ofitzharding/sq17-lean/blob/v1.0.0/README.md
+独立复核与移植讨论 https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/6656
+常数比较与几何接口 https://github.com/wufangsihan-bit/sq17-rational-certificate/blob/main/SquarePackingRefutation.lean
+可复用的四轴分离证明 https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/Cuts/Task3459b336b81e2795402a62c5.lean

@@ -1,0 +1,25 @@
+17 个单位正方形装填 · F2 单文件内核试验
+2026-12-02（北京时间）
+
+结果
+在边长 4.676 的闭正方形容器内，编号 0、1、4、6、8、12、16、17、18、19、20 的 11 个闭多边形区不能各自指派一个不同的单位正方形中心。各方块可以独立转动，边界可以相切。单文件中的 F2.Geometry.forbidden_F2 证明这个结论。F2.Geometry.forbidden_F2_at_desk 直接采用边长 467553/100000 的墙界、开内部不交条件和从 17 块中任意选取 11 块的单射，推出同样的矛盾。
+
+证明
+把坐标乘 1000，以整数端点的闭矩形覆盖真实中心。每块单位正方形含半径 500 的内切圆。若中心在矩形 u=[x,X]×[y,Y]，令 H=min(1415,2X,2(4676−x),2Y,2(4676−y))，内接轴平行正方形的半边长至少为 floor(500000/H)。墙允许的转角决定了这个下界。对一对中心盒，比较圆与圆、内接正方形与内接正方形、圆与内接正方形。只在严格重叠时用作排除。Lean 中的几何证明通过两块真实方块的单位分离法向完成这些比较。
+
+0.010 网格帮助找到排除顺序。交给 Lean 的证书使用闭矩形的精确二分，二分面的点在两边都保留。556 条矩形排除中有 70 条来自多边形边界，149 条合并两个已排除的子矩形，337 条逐一覆盖另一标签的所有可能位置。最终区号 12 的整个初始矩形被排除。独立 Python 整数重放记录了 2,591 次圆圆、317 次方方、3,027 次混合碰撞判据。
+
+核验
+在 Windows x86_64、Lean 4.36.0、Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 环境中，F2Standalone.lean 单文件为 338,106 字节。
+源码单线程编译退出 0，用时 89.196 秒，进程峰值工作集 2,686,001,152 字节。leanchecker 单独重放该模块，使用 Mathlib 预编译依赖，退出 0，用时 84.645 秒，峰值 1,651,064,832 字节。两个几何定理的公理报告均只列 propext、Classical.choice、Quot.sound。有限矩形证书定理只列 propext。构造搜索和 NumPy 都不属于 Lean 证明的依赖。
+单文件 SHA256 为 6e721706885db5d07abd580c6a922fe64e04b218d99713d5a7def0a2e893eb06。
+
+引用和边界
+闭多边形顶点、方块及分离法向使用 Oscar Fitzharding 的 sq17-lean v1.0.0 相关源码。本文件保留 MIT 许可证。上游已经给出全局精确最优值。这里单独核验平台题面下的 F2 禁形。F2 已计入前阶段七组禁形与 30,278 个幸存占区轨道的统计。此次新增的是几何到有限证书的完整内核证明，新增整类扣除为零。
+https://github.com/ofitzharding/sq17-lean/tree/0a7167efa8dcae7fa73855890630fb7e2de550ed
+
+复跑
+准备同版本的 Lean 与 Mathlib 工程，把 F2Standalone.lean 放在该工程的根目录，在工程根目录依次执行
+  lake env lean -j 1 -o .lake/build/lib/lean/F2Standalone.olean F2Standalone.lean
+  lake env leanchecker -v F2Standalone
+其中 .lake/build/lib/lean 应为已存在的构建目录。只复核矩形证书时，将 verify_rectangles.py 与 F2_RECTANGLES.json 放在同一目录，运行 python -B verify_rectangles.py。
